@@ -1,0 +1,9 @@
+{
+ "proposal":"Gitwood prospective sidecar v1",
+ "synthetic":true,
+ "contribution":"synthetic-notebook-060",
+ "scope":{"opt_in":true,"purpose":"private measurement only","release":false,"payment":false,"delete_on_request":true,"retention_days":180},
+ "before":{"source":"prior.csv zero-based 10581, see lock for UTC and digest","requirement":"design","knowledge":"3 steps complete","method":"22 sequential steps","allocated":12,"sunk":3,"expected_completion":"19 more mornings at unit pace","declared_estimate":13,"alternatives":["shortcut","stop"]},
+ "after":{"intervention":"inherited notebook","revision":"new goal","actual_mornings":6,"output":17,"reallocation_observed":null},
+ "assessment":{"signed_remaining_savings_90_percent":[-11.47,21.32],"verification":"A10 external synthetic comparisons and class calibration, no independent individual confirmation","status":"abstain","lost_learning":null}
+}

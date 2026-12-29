@@ -1,0 +1,10 @@
+{
+ "status":"unissued private template",
+ "completion":{"requirement_revision":null,"verified_at":null,"independent_receipt":null,"agreed_fee":null,"payment_committed":false,"paid_minutes_remaining":30},
+ "choice":null,
+ "before":{"time":null,"question":null,"why":null,"disconfirming_evidence":null,"expected_cost":null,"beneficiaries":[]},
+ "after":{"time":null,"cost":null,"observations":[],"discoveries":[],"failed_attempts":[],"inheritance":null,"unresolved":[]},
+ "review":{"blind_dimensions":[],"handoff_evidence":[],"outcome":null},
+ "lineage":{"consequence_ids":[],"funding_sources":[],"next_decision":null},
+ "permissions":{"record":false,"reuse":false,"attribute":false,"broadcast":false}
+}

@@ -1,0 +1,8 @@
+blocked 845 corrections 143
+2 cost at .04 per rating 7.222
+3 cost at .04 per rating 17.531
+4 cost at .04 per rating 19.216
+8 cost at .04 per rating 18.433
+10 cost at .04 per rating 13.937
+0.0 0.45987221558348346 0.7468604941151863
+12.0 0.46229058550922053 0.7442460055328025

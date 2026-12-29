@@ -1,0 +1,13 @@
+{
+  "status":"private unissued template",
+  "identity":{"id":null,"revision":null,"author":null,"timestamp":null,"original_question":null,"parent_receipts":[]},
+  "prior_knowledge":{"recipient":null,"snapshot":null,"candidate_universe":null,"coverage_evidence":null},
+  "new_evidence":{"kind":null,"claim":null,"artifact":null,"eliminated":[],"remaining_uncertainty":[],"outside_possibilities":"unknown"},
+  "applicability":{"assumptions":[],"domain":null,"valid_until":null,"conflicts":[]},
+  "verification":{"reviewer":null,"procedure":null,"independence":null,"scope_alignment":null,"verdict":"pending"},
+  "reactivation":{"triggers":[],"next_review":null,"responsible":null},
+  "subsequent_use":[],
+  "displaced_work":{"recipient_plan_before_access":null,"matched_comparator":null,"remaining_without":null,"remaining_with":null,"costs":{"creation":null,"verification":null,"transfer":null,"maintenance":null,"opportunity":null},"quality_change":null,"success_change":null,"confidence":null},
+  "accounting":{"independent_consequence_ids":[],"overlap_group":null,"credit_rule":null,"payment_status":"unassessed"},
+  "permissions":{"inspect":false,"reuse":false,"publish":false}
+}

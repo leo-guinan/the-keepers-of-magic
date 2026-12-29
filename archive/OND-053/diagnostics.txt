@@ -1,0 +1,4 @@
+narrow 1 [(1, np.float64(-1.202)), (5, np.float64(2.779)), (9, np.float64(3.358)), (11, np.float64(3.928))]
+narrow 10 [(1, np.float64(0.008)), (5, np.float64(2.125)), (9, np.float64(2.703)), (11, np.float64(3.928))]
+narrow 50 [(1, np.float64(5.386)), (5, np.float64(-0.786)), (9, np.float64(-0.207)), (11, np.float64(3.928))]
+reuse threshold 0.3157273940607273

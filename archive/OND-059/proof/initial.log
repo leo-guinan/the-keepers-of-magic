@@ -1,0 +1,9 @@
+proof/Obligations.lean:14:48: error: failed to synthesize
+  Decidable (evenFace 1 ∧ small 1)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'disjointDie' does not depend on any axioms
+'manuscript' depends on axioms: [propext, sorryAx]
+'restricted' does not depend on any axioms
+'narrow' does not depend on any axioms
+'coins' does not depend on any axioms

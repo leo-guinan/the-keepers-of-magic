@@ -1,0 +1,16 @@
+id,review_item,source,status,limitation
+OND-050,OND-050 • The economics of stewardship,archive/OND-050/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-051,OND-051 • The economics of finding a keeper,archive/OND-051/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-052,OND-052 • The economics of permission,archive/OND-052/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-053,OND-053 • The economics of useful examinations,archive/OND-053/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-054,OND-054 · The economics of teaching the world to check,archive/OND-054/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-055,OND-055 • The economics of knowing when to stop,archive/OND-055/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-056,OND-056 · The economics of curiosity,archive/OND-056/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-057,OND-057 · The economics of a good question,archive/OND-057/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-058,OND-058 · The economics of an unanswered question,archive/OND-058/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-059,OND-059 · The economics of partial understanding,archive/OND-059/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-060,OND-060 · The economics of the counterfactual,archive/OND-060/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+OND-061,OND-061 · The economics of the displaced future,archive/OND-061/README.md,source indexed,"Map exact manuscript wording, unit, denominator, costs and uncertainty before approval"
+061-reversal,3618/7680,audit/replicate.py,count reconstructed,same synthetic cases
+061-original_optimal,2529/7680,audit/replicate.py,count reconstructed,same synthetic cases
+061-option,+0.71086664,audit/replicate.py,exploratory,same synthetic cases

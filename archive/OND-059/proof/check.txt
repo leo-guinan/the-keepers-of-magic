@@ -1,0 +1,5 @@
+'disjointDie' does not depend on any axioms
+'manuscript' depends on axioms: [propext]
+'restricted' does not depend on any axioms
+'narrow' does not depend on any axioms
+'coins' does not depend on any axioms

@@ -1,0 +1,58 @@
+scenario,cause,eliminatedThen,survivesNow,inOriginalList
+unchanged,case seam,True,False,True
+unchanged,loose grille,True,False,True
+unchanged,button spring,True,False,True
+unchanged,lid hinge,True,False,True
+unchanged,switch contact,True,False,True
+unchanged,battery clip,True,False,True
+unchanged,wire against case,True,False,True
+unchanged,transformer,True,False,True
+unchanged,lamp mount,True,False,True
+unchanged,speaker cone,True,False,True
+unchanged,relay armature,True,False,True
+unchanged,knob washer,True,False,True
+unchanged,loose screw,True,False,True
+unchanged,dial glass,True,False,True
+unchanged,rubber foot,True,False,True
+unchanged,cable strain relief,True,False,True
+unchanged,terminal lug,True,False,True
+unchanged,metal tongue,False,True,True
+unchanged,bench resonance,False,False,False
+changed,case seam,True,True,True
+changed,loose grille,True,False,True
+changed,button spring,True,False,True
+changed,lid hinge,True,False,True
+changed,switch contact,True,False,True
+changed,battery clip,True,False,True
+changed,wire against case,True,False,True
+changed,transformer,True,False,True
+changed,lamp mount,True,False,True
+changed,speaker cone,True,False,True
+changed,relay armature,True,False,True
+changed,knob washer,True,False,True
+changed,loose screw,True,False,True
+changed,dial glass,True,False,True
+changed,rubber foot,True,False,True
+changed,cable strain relief,True,False,True
+changed,terminal lug,True,False,True
+changed,metal tongue,False,False,True
+changed,bench resonance,False,False,False
+outside,case seam,True,False,True
+outside,loose grille,True,False,True
+outside,button spring,True,False,True
+outside,lid hinge,True,False,True
+outside,switch contact,True,False,True
+outside,battery clip,True,False,True
+outside,wire against case,True,False,True
+outside,transformer,True,False,True
+outside,lamp mount,True,False,True
+outside,speaker cone,True,False,True
+outside,relay armature,True,False,True
+outside,knob washer,True,False,True
+outside,loose screw,True,False,True
+outside,dial glass,True,False,True
+outside,rubber foot,True,False,True
+outside,cable strain relief,True,False,True
+outside,terminal lug,True,False,True
+outside,metal tongue,False,False,True
+outside,bench resonance,False,True,False

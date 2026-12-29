@@ -1,0 +1,107 @@
+{
+  "status": "fictional Gitwood fixture, no grant of authority",
+  "extends": "OND-056/inquiry.json",
+  "custody": {
+    "export": "private portable copy",
+    "successor": null,
+    "permissions": [],
+    "rights_on_transfer": "review required",
+    "credit": "preserve original observer, author, translator, funder and solver separately"
+  },
+  "events": [
+    {
+      "id": "q",
+      "at": "generation 0",
+      "event": "asked",
+      "actor": "child",
+      "question": "What causes the sound before the green light?",
+      "evidence": "observation o1"
+    },
+    {
+      "id": "f",
+      "at": "generation 1",
+      "event": "opened",
+      "actor": "keeper",
+      "funding": "morning 1",
+      "responsible": "workshop",
+      "scope": "original box",
+      "evidence": "allocation receipt"
+    },
+    {
+      "id": "t",
+      "at": "generation 1",
+      "event": "translation",
+      "actor": "artist",
+      "evidence": "timed audio sketch of o1"
+    },
+    {
+      "id": "d1",
+      "at": "generation 2",
+      "event": "partial",
+      "actor": "investigator",
+      "scope": "timing only",
+      "opening": "f",
+      "review": "reviewer A",
+      "evidence": "trace 1"
+    },
+    {
+      "id": "r",
+      "at": "generation 3",
+      "event": "rediscovered",
+      "actor": "neighbor",
+      "evidence": "independent notebook, no recorded dependency"
+    },
+    {
+      "id": "f2",
+      "at": "generation 4",
+      "event": "reopened",
+      "actor": "new keeper",
+      "funding": "morning 2",
+      "responsible": "second workshop",
+      "scope": "original box and scope limits",
+      "evidence": "renewed mandate"
+    },
+    {
+      "id": "d2",
+      "at": "generation 5",
+      "event": "resolved",
+      "actor": "solver",
+      "scope": "original box only",
+      "opening": "f2",
+      "review": "reviewer B",
+      "evidence": "fictional isolation test"
+    },
+    {
+      "id": "s",
+      "at": "generation 5",
+      "event": "superseded",
+      "actor": "reviewer B",
+      "prior": "d1",
+      "by": "d2",
+      "evidence": "revision memo"
+    },
+    {
+      "id": "d3",
+      "at": "generation 5",
+      "event": "impossible",
+      "actor": "reviewer C",
+      "scope": "identify unique cause from a one-bit light alone",
+      "opening": "f2",
+      "review": "reviewer D",
+      "evidence": "two distinct causes give identical light traces"
+    }
+  ],
+  "attribution": {
+    "priority_receipt": "q",
+    "documented_dependencies": [],
+    "independent_rediscovery": [
+      "r"
+    ],
+    "counterfactual": {
+      "assumptions": null,
+      "benefit_with": null,
+      "benefit_without": null
+    },
+    "recognition_agreement": null
+  }
+}

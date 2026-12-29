@@ -1,0 +1,1383 @@
+story,event,generation,syntheticUTC,role,kind,depends,evidence
+0,0.obs,0,2000-01-01T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 0
+0,0.A,0,2000-01-01T00:00:00+00:00,author-A,asked,0.obs,Does pre-acceptance vibration predict later wear?
+0,0.T,1,2000-12-31T00:00:00+00:00,translator,reformulation,0.A,Compare spectral onset and service records
+0,0.I,1,2000-12-31T00:00:00+00:00,sponsor,opened,0.T,one funded bench test
+0,0.failure,1,2000-12-31T00:00:00+00:00,investigator,failed,0.I,wear record inconclusive
+0,0.surprise,2,2001-12-31T00:00:00+00:00,investigator,observation,0.failure,phase drift also present in a reference clock
+0,0.child,2,2001-12-31T00:00:00+00:00,investigator,asked,0.surprise,Can phase drift predict loss of synchronization?
+0,0.missA,6,2005-12-30T00:00:00+00:00,solver-A,failed,0.child,no replicated effect
+1,1.obs,0,2000-01-02T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 1
+1,1.A,0,2000-01-02T00:00:00+00:00,author-A,asked,1.obs,Does pre-acceptance vibration predict later wear?
+1,1.T,1,2001-01-01T00:00:00+00:00,translator,reformulation,1.A,Compare spectral onset and service records
+1,1.I,1,2001-01-01T00:00:00+00:00,sponsor,opened,1.T,one funded bench test
+1,1.failure,1,2001-01-01T00:00:00+00:00,investigator,failed,1.I,wear record inconclusive
+1,1.surprise,2,2002-01-01T00:00:00+00:00,investigator,observation,1.failure,phase drift also present in a reference clock
+1,1.child,2,2002-01-01T00:00:00+00:00,investigator,asked,1.surprise,Can phase drift predict loss of synchronization?
+1,1.proofA,5,2004-12-31T00:00:00+00:00,solver-A,resolved,1.child,clock drift test reproduced
+1,1.use,6,2005-12-31T00:00:00+00:00,beneficiary,discovery,1.proofA,unrelated relay scheduling fault resolved
+2,2.obs,0,2000-01-03T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 2
+2,2.A,0,2000-01-03T00:00:00+00:00,author-A,asked,2.obs,Does pre-acceptance vibration predict later wear?
+2,2.T,1,2001-01-02T00:00:00+00:00,translator,reformulation,2.A,Compare spectral onset and service records
+2,2.I,1,2001-01-02T00:00:00+00:00,sponsor,opened,2.T,one funded bench test
+2,2.failure,1,2001-01-02T00:00:00+00:00,investigator,failed,2.I,wear record inconclusive
+2,2.B,1,2001-01-02T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+2,2.surprise,2,2002-01-02T00:00:00+00:00,investigator,observation,2.failure,phase drift also present in a reference clock
+2,2.child,2,2002-01-02T00:00:00+00:00,investigator,asked,2.surprise,Can phase drift predict loss of synchronization?
+2,2.IB,2,2002-01-02T00:00:00+00:00,other team,opened,2.B,independent synchronization test
+2,2.proofA,3,2003-01-02T00:00:00+00:00,solver-A,resolved,2.child,clock drift test reproduced
+2,2.proofB,3,2003-01-02T00:00:00+00:00,solver-B,resolved,2.IB,independent test result
+2,2.use,4,2004-01-02T00:00:00+00:00,beneficiary,discovery,2.proofA,unrelated relay scheduling fault resolved
+3,3.obs,0,2000-01-04T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 3
+3,3.A,0,2000-01-04T00:00:00+00:00,author-A,asked,3.obs,Does pre-acceptance vibration predict later wear?
+3,3.T,1,2001-01-03T00:00:00+00:00,translator,reformulation,3.A,Compare spectral onset and service records
+3,3.I,1,2001-01-03T00:00:00+00:00,sponsor,opened,3.T,one funded bench test
+3,3.failure,1,2001-01-03T00:00:00+00:00,investigator,failed,3.I,wear record inconclusive
+3,3.surprise,2,2002-01-03T00:00:00+00:00,investigator,observation,3.failure,phase drift also present in a reference clock
+3,3.child,2,2002-01-03T00:00:00+00:00,investigator,asked,3.surprise,Can phase drift predict loss of synchronization?
+3,3.missA,6,2006-01-02T00:00:00+00:00,solver-A,failed,3.child,no replicated effect
+4,4.obs,0,2000-01-05T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 4
+4,4.A,0,2000-01-05T00:00:00+00:00,author-A,asked,4.obs,Does pre-acceptance vibration predict later wear?
+4,4.T,1,2001-01-04T00:00:00+00:00,translator,reformulation,4.A,Compare spectral onset and service records
+4,4.I,1,2001-01-04T00:00:00+00:00,sponsor,opened,4.T,one funded bench test
+4,4.failure,1,2001-01-04T00:00:00+00:00,investigator,failed,4.I,wear record inconclusive
+4,4.B,1,2001-01-04T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+4,4.surprise,2,2002-01-04T00:00:00+00:00,investigator,observation,4.failure,phase drift also present in a reference clock
+4,4.child,2,2002-01-04T00:00:00+00:00,investigator,asked,4.surprise,Can phase drift predict loss of synchronization?
+4,4.IB,2,2002-01-04T00:00:00+00:00,other team,opened,4.B,independent synchronization test
+4,4.proofB,5,2005-01-03T00:00:00+00:00,solver-B,resolved,4.IB,independent test result
+4,4.missA,6,2006-01-03T00:00:00+00:00,solver-A,failed,4.child,no replicated effect
+4,4.use,6,2006-01-03T00:00:00+00:00,beneficiary,discovery,4.proofB,unrelated relay scheduling fault resolved
+5,5.obs,0,2000-01-06T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 5
+5,5.A,0,2000-01-06T00:00:00+00:00,author-A,asked,5.obs,Does pre-acceptance vibration predict later wear?
+5,5.T,1,2001-01-05T00:00:00+00:00,translator,reformulation,5.A,Compare spectral onset and service records
+5,5.I,1,2001-01-05T00:00:00+00:00,sponsor,opened,5.T,one funded bench test
+5,5.failure,1,2001-01-05T00:00:00+00:00,investigator,failed,5.I,wear record inconclusive
+5,5.B,1,2001-01-05T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+5,5.surprise,2,2002-01-05T00:00:00+00:00,investigator,observation,5.failure,phase drift also present in a reference clock
+5,5.child,2,2002-01-05T00:00:00+00:00,investigator,asked,5.surprise,Can phase drift predict loss of synchronization?
+5,5.IB,2,2002-01-05T00:00:00+00:00,other team,opened,5.B,independent synchronization test
+5,5.proofA,4,2004-01-05T00:00:00+00:00,solver-A,resolved,5.child,clock drift test reproduced
+5,5.use,5,2005-01-04T00:00:00+00:00,beneficiary,discovery,5.proofA,unrelated relay scheduling fault resolved
+5,5.missB,6,2006-01-04T00:00:00+00:00,solver-B,failed,5.IB,independent test result
+6,6.obs,0,2000-01-07T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 6
+6,6.A,0,2000-01-07T00:00:00+00:00,author-A,asked,6.obs,Does pre-acceptance vibration predict later wear?
+6,6.T,1,2001-01-06T00:00:00+00:00,translator,reformulation,6.A,Compare spectral onset and service records
+6,6.I,1,2001-01-06T00:00:00+00:00,sponsor,opened,6.T,one funded bench test
+6,6.failure,1,2001-01-06T00:00:00+00:00,investigator,failed,6.I,wear record inconclusive
+6,6.surprise,2,2002-01-06T00:00:00+00:00,investigator,observation,6.failure,phase drift also present in a reference clock
+6,6.child,2,2002-01-06T00:00:00+00:00,investigator,asked,6.surprise,Can phase drift predict loss of synchronization?
+6,6.proofA,6,2006-01-05T00:00:00+00:00,solver-A,resolved,6.child,clock drift test reproduced
+6,6.use,7,2007-01-05T00:00:00+00:00,beneficiary,discovery,6.proofA,unrelated relay scheduling fault resolved
+7,7.obs,0,2000-01-08T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 7
+7,7.A,0,2000-01-08T00:00:00+00:00,author-A,asked,7.obs,Does pre-acceptance vibration predict later wear?
+7,7.T,1,2001-01-07T00:00:00+00:00,translator,reformulation,7.A,Compare spectral onset and service records
+7,7.I,1,2001-01-07T00:00:00+00:00,sponsor,opened,7.T,one funded bench test
+7,7.failure,1,2001-01-07T00:00:00+00:00,investigator,failed,7.I,wear record inconclusive
+7,7.B,1,2001-01-07T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+7,7.surprise,2,2002-01-07T00:00:00+00:00,investigator,observation,7.failure,phase drift also present in a reference clock
+7,7.child,2,2002-01-07T00:00:00+00:00,investigator,asked,7.surprise,Can phase drift predict loss of synchronization?
+7,7.IB,2,2002-01-07T00:00:00+00:00,other team,opened,7.B,independent synchronization test
+7,7.proofA,3,2003-01-07T00:00:00+00:00,solver-A,resolved,7.child,clock drift test reproduced
+7,7.use,4,2004-01-07T00:00:00+00:00,beneficiary,discovery,7.proofA,unrelated relay scheduling fault resolved
+7,7.proofB,6,2006-01-06T00:00:00+00:00,solver-B,resolved,7.IB,independent test result
+8,8.obs,0,2000-01-09T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 8
+8,8.A,0,2000-01-09T00:00:00+00:00,author-A,asked,8.obs,Does pre-acceptance vibration predict later wear?
+8,8.T,1,2001-01-08T00:00:00+00:00,translator,reformulation,8.A,Compare spectral onset and service records
+8,8.I,1,2001-01-08T00:00:00+00:00,sponsor,opened,8.T,one funded bench test
+8,8.failure,1,2001-01-08T00:00:00+00:00,investigator,failed,8.I,wear record inconclusive
+8,8.B,1,2001-01-08T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+8,8.surprise,2,2002-01-08T00:00:00+00:00,investigator,observation,8.failure,phase drift also present in a reference clock
+8,8.child,2,2002-01-08T00:00:00+00:00,investigator,asked,8.surprise,Can phase drift predict loss of synchronization?
+8,8.IB,2,2002-01-08T00:00:00+00:00,other team,opened,8.B,independent synchronization test
+8,8.proofB,3,2003-01-08T00:00:00+00:00,solver-B,resolved,8.IB,independent test result
+8,8.use,4,2004-01-08T00:00:00+00:00,beneficiary,discovery,8.proofB,unrelated relay scheduling fault resolved
+8,8.proofA,6,2006-01-07T00:00:00+00:00,solver-A,resolved,8.child,clock drift test reproduced
+9,9.obs,0,2000-01-10T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 9
+9,9.A,0,2000-01-10T00:00:00+00:00,author-A,asked,9.obs,Does pre-acceptance vibration predict later wear?
+9,9.T,1,2001-01-09T00:00:00+00:00,translator,reformulation,9.A,Compare spectral onset and service records
+9,9.I,1,2001-01-09T00:00:00+00:00,sponsor,opened,9.T,one funded bench test
+9,9.failure,1,2001-01-09T00:00:00+00:00,investigator,failed,9.I,wear record inconclusive
+9,9.B,1,2001-01-09T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+9,9.surprise,2,2002-01-09T00:00:00+00:00,investigator,observation,9.failure,phase drift also present in a reference clock
+9,9.child,2,2002-01-09T00:00:00+00:00,investigator,asked,9.surprise,Can phase drift predict loss of synchronization?
+9,9.IB,2,2002-01-09T00:00:00+00:00,other team,opened,9.B,independent synchronization test
+9,9.proofB,4,2004-01-09T00:00:00+00:00,solver-B,resolved,9.IB,independent test result
+9,9.use,5,2005-01-08T00:00:00+00:00,beneficiary,discovery,9.proofB,unrelated relay scheduling fault resolved
+9,9.missA,6,2006-01-08T00:00:00+00:00,solver-A,failed,9.child,no replicated effect
+10,10.obs,0,2000-01-11T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 10
+10,10.A,0,2000-01-11T00:00:00+00:00,author-A,asked,10.obs,Does pre-acceptance vibration predict later wear?
+10,10.T,1,2001-01-10T00:00:00+00:00,translator,reformulation,10.A,Compare spectral onset and service records
+10,10.I,1,2001-01-10T00:00:00+00:00,sponsor,opened,10.T,one funded bench test
+10,10.failure,1,2001-01-10T00:00:00+00:00,investigator,failed,10.I,wear record inconclusive
+10,10.B,1,2001-01-10T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+10,10.surprise,2,2002-01-10T00:00:00+00:00,investigator,observation,10.failure,phase drift also present in a reference clock
+10,10.child,2,2002-01-10T00:00:00+00:00,investigator,asked,10.surprise,Can phase drift predict loss of synchronization?
+10,10.IB,2,2002-01-10T00:00:00+00:00,other team,opened,10.B,independent synchronization test
+10,10.missA,6,2006-01-09T00:00:00+00:00,solver-A,failed,10.child,no replicated effect
+10,10.missB,6,2006-01-09T00:00:00+00:00,solver-B,failed,10.IB,independent test result
+11,11.obs,0,2000-01-12T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 11
+11,11.A,0,2000-01-12T00:00:00+00:00,author-A,asked,11.obs,Does pre-acceptance vibration predict later wear?
+11,11.T,1,2001-01-11T00:00:00+00:00,translator,reformulation,11.A,Compare spectral onset and service records
+11,11.I,1,2001-01-11T00:00:00+00:00,sponsor,opened,11.T,one funded bench test
+11,11.failure,1,2001-01-11T00:00:00+00:00,investigator,failed,11.I,wear record inconclusive
+11,11.B,1,2001-01-11T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+11,11.surprise,2,2002-01-11T00:00:00+00:00,investigator,observation,11.failure,phase drift also present in a reference clock
+11,11.child,2,2002-01-11T00:00:00+00:00,investigator,asked,11.surprise,Can phase drift predict loss of synchronization?
+11,11.IB,2,2002-01-11T00:00:00+00:00,other team,opened,11.B,independent synchronization test
+11,11.proofA,3,2003-01-11T00:00:00+00:00,solver-A,resolved,11.child,clock drift test reproduced
+11,11.use,4,2004-01-11T00:00:00+00:00,beneficiary,discovery,11.proofA,unrelated relay scheduling fault resolved
+11,11.proofB,6,2006-01-10T00:00:00+00:00,solver-B,resolved,11.IB,independent test result
+12,12.obs,0,2000-01-13T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 12
+12,12.A,0,2000-01-13T00:00:00+00:00,author-A,asked,12.obs,Does pre-acceptance vibration predict later wear?
+12,12.T,1,2001-01-12T00:00:00+00:00,translator,reformulation,12.A,Compare spectral onset and service records
+12,12.I,1,2001-01-12T00:00:00+00:00,sponsor,opened,12.T,one funded bench test
+12,12.failure,1,2001-01-12T00:00:00+00:00,investigator,failed,12.I,wear record inconclusive
+12,12.B,1,2001-01-12T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+12,12.surprise,2,2002-01-12T00:00:00+00:00,investigator,observation,12.failure,phase drift also present in a reference clock
+12,12.child,2,2002-01-12T00:00:00+00:00,investigator,asked,12.surprise,Can phase drift predict loss of synchronization?
+12,12.IB,2,2002-01-12T00:00:00+00:00,other team,opened,12.B,independent synchronization test
+12,12.proofA,5,2005-01-11T00:00:00+00:00,solver-A,resolved,12.child,clock drift test reproduced
+12,12.missB,5,2005-01-11T00:00:00+00:00,solver-B,failed,12.IB,independent test result
+12,12.use,6,2006-01-11T00:00:00+00:00,beneficiary,discovery,12.proofA,unrelated relay scheduling fault resolved
+13,13.obs,0,2000-01-14T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 13
+13,13.A,0,2000-01-14T00:00:00+00:00,author-A,asked,13.obs,Does pre-acceptance vibration predict later wear?
+13,13.T,1,2001-01-13T00:00:00+00:00,translator,reformulation,13.A,Compare spectral onset and service records
+13,13.I,1,2001-01-13T00:00:00+00:00,sponsor,opened,13.T,one funded bench test
+13,13.failure,1,2001-01-13T00:00:00+00:00,investigator,failed,13.I,wear record inconclusive
+13,13.surprise,2,2002-01-13T00:00:00+00:00,investigator,observation,13.failure,phase drift also present in a reference clock
+13,13.child,2,2002-01-13T00:00:00+00:00,investigator,asked,13.surprise,Can phase drift predict loss of synchronization?
+13,13.proofA,4,2004-01-13T00:00:00+00:00,solver-A,resolved,13.child,clock drift test reproduced
+13,13.use,5,2005-01-12T00:00:00+00:00,beneficiary,discovery,13.proofA,unrelated relay scheduling fault resolved
+14,14.obs,0,2000-01-15T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 14
+14,14.A,0,2000-01-15T00:00:00+00:00,author-A,asked,14.obs,Does pre-acceptance vibration predict later wear?
+14,14.T,1,2001-01-14T00:00:00+00:00,translator,reformulation,14.A,Compare spectral onset and service records
+14,14.I,1,2001-01-14T00:00:00+00:00,sponsor,opened,14.T,one funded bench test
+14,14.failure,1,2001-01-14T00:00:00+00:00,investigator,failed,14.I,wear record inconclusive
+14,14.surprise,2,2002-01-14T00:00:00+00:00,investigator,observation,14.failure,phase drift also present in a reference clock
+14,14.child,2,2002-01-14T00:00:00+00:00,investigator,asked,14.surprise,Can phase drift predict loss of synchronization?
+14,14.proofA,3,2003-01-14T00:00:00+00:00,solver-A,resolved,14.child,clock drift test reproduced
+14,14.use,4,2004-01-14T00:00:00+00:00,beneficiary,discovery,14.proofA,unrelated relay scheduling fault resolved
+15,15.obs,0,2000-01-16T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 15
+15,15.A,0,2000-01-16T00:00:00+00:00,author-A,asked,15.obs,Does pre-acceptance vibration predict later wear?
+15,15.T,1,2001-01-15T00:00:00+00:00,translator,reformulation,15.A,Compare spectral onset and service records
+15,15.I,1,2001-01-15T00:00:00+00:00,sponsor,opened,15.T,one funded bench test
+15,15.failure,1,2001-01-15T00:00:00+00:00,investigator,failed,15.I,wear record inconclusive
+15,15.B,1,2001-01-15T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+15,15.surprise,2,2002-01-15T00:00:00+00:00,investigator,observation,15.failure,phase drift also present in a reference clock
+15,15.child,2,2002-01-15T00:00:00+00:00,investigator,asked,15.surprise,Can phase drift predict loss of synchronization?
+15,15.IB,2,2002-01-15T00:00:00+00:00,other team,opened,15.B,independent synchronization test
+15,15.proofA,3,2003-01-15T00:00:00+00:00,solver-A,resolved,15.child,clock drift test reproduced
+15,15.proofB,3,2003-01-15T00:00:00+00:00,solver-B,resolved,15.IB,independent test result
+15,15.use,4,2004-01-15T00:00:00+00:00,beneficiary,discovery,15.proofA,unrelated relay scheduling fault resolved
+16,16.obs,0,2000-01-17T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 16
+16,16.A,0,2000-01-17T00:00:00+00:00,author-A,asked,16.obs,Does pre-acceptance vibration predict later wear?
+16,16.T,1,2001-01-16T00:00:00+00:00,translator,reformulation,16.A,Compare spectral onset and service records
+16,16.I,1,2001-01-16T00:00:00+00:00,sponsor,opened,16.T,one funded bench test
+16,16.failure,1,2001-01-16T00:00:00+00:00,investigator,failed,16.I,wear record inconclusive
+16,16.surprise,2,2002-01-16T00:00:00+00:00,investigator,observation,16.failure,phase drift also present in a reference clock
+16,16.child,2,2002-01-16T00:00:00+00:00,investigator,asked,16.surprise,Can phase drift predict loss of synchronization?
+16,16.proofA,5,2005-01-15T00:00:00+00:00,solver-A,resolved,16.child,clock drift test reproduced
+16,16.use,6,2006-01-15T00:00:00+00:00,beneficiary,discovery,16.proofA,unrelated relay scheduling fault resolved
+17,17.obs,0,2000-01-18T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 17
+17,17.A,0,2000-01-18T00:00:00+00:00,author-A,asked,17.obs,Does pre-acceptance vibration predict later wear?
+17,17.T,1,2001-01-17T00:00:00+00:00,translator,reformulation,17.A,Compare spectral onset and service records
+17,17.I,1,2001-01-17T00:00:00+00:00,sponsor,opened,17.T,one funded bench test
+17,17.failure,1,2001-01-17T00:00:00+00:00,investigator,failed,17.I,wear record inconclusive
+17,17.surprise,2,2002-01-17T00:00:00+00:00,investigator,observation,17.failure,phase drift also present in a reference clock
+17,17.child,2,2002-01-17T00:00:00+00:00,investigator,asked,17.surprise,Can phase drift predict loss of synchronization?
+17,17.proofA,3,2003-01-17T00:00:00+00:00,solver-A,resolved,17.child,clock drift test reproduced
+17,17.use,4,2004-01-17T00:00:00+00:00,beneficiary,discovery,17.proofA,unrelated relay scheduling fault resolved
+18,18.obs,0,2000-01-19T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 18
+18,18.A,0,2000-01-19T00:00:00+00:00,author-A,asked,18.obs,Does pre-acceptance vibration predict later wear?
+18,18.T,1,2001-01-18T00:00:00+00:00,translator,reformulation,18.A,Compare spectral onset and service records
+18,18.I,1,2001-01-18T00:00:00+00:00,sponsor,opened,18.T,one funded bench test
+18,18.failure,1,2001-01-18T00:00:00+00:00,investigator,failed,18.I,wear record inconclusive
+18,18.surprise,2,2002-01-18T00:00:00+00:00,investigator,observation,18.failure,phase drift also present in a reference clock
+18,18.child,2,2002-01-18T00:00:00+00:00,investigator,asked,18.surprise,Can phase drift predict loss of synchronization?
+18,18.proofA,4,2004-01-18T00:00:00+00:00,solver-A,resolved,18.child,clock drift test reproduced
+18,18.use,5,2005-01-17T00:00:00+00:00,beneficiary,discovery,18.proofA,unrelated relay scheduling fault resolved
+19,19.obs,0,2000-01-20T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 19
+19,19.A,0,2000-01-20T00:00:00+00:00,author-A,asked,19.obs,Does pre-acceptance vibration predict later wear?
+19,19.T,1,2001-01-19T00:00:00+00:00,translator,reformulation,19.A,Compare spectral onset and service records
+19,19.I,1,2001-01-19T00:00:00+00:00,sponsor,opened,19.T,one funded bench test
+19,19.failure,1,2001-01-19T00:00:00+00:00,investigator,failed,19.I,wear record inconclusive
+19,19.B,1,2001-01-19T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+19,19.surprise,2,2002-01-19T00:00:00+00:00,investigator,observation,19.failure,phase drift also present in a reference clock
+19,19.child,2,2002-01-19T00:00:00+00:00,investigator,asked,19.surprise,Can phase drift predict loss of synchronization?
+19,19.IB,2,2002-01-19T00:00:00+00:00,other team,opened,19.B,independent synchronization test
+19,19.missA,6,2006-01-18T00:00:00+00:00,solver-A,failed,19.child,no replicated effect
+19,19.proofB,6,2006-01-18T00:00:00+00:00,solver-B,resolved,19.IB,independent test result
+19,19.use,7,2007-01-18T00:00:00+00:00,beneficiary,discovery,19.proofB,unrelated relay scheduling fault resolved
+20,20.obs,0,2000-01-21T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 20
+20,20.A,0,2000-01-21T00:00:00+00:00,author-A,asked,20.obs,Does pre-acceptance vibration predict later wear?
+20,20.T,1,2001-01-20T00:00:00+00:00,translator,reformulation,20.A,Compare spectral onset and service records
+20,20.I,1,2001-01-20T00:00:00+00:00,sponsor,opened,20.T,one funded bench test
+20,20.failure,1,2001-01-20T00:00:00+00:00,investigator,failed,20.I,wear record inconclusive
+20,20.B,1,2001-01-20T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+20,20.surprise,2,2002-01-20T00:00:00+00:00,investigator,observation,20.failure,phase drift also present in a reference clock
+20,20.child,2,2002-01-20T00:00:00+00:00,investigator,asked,20.surprise,Can phase drift predict loss of synchronization?
+20,20.IB,2,2002-01-20T00:00:00+00:00,other team,opened,20.B,independent synchronization test
+20,20.proofB,3,2003-01-20T00:00:00+00:00,solver-B,resolved,20.IB,independent test result
+20,20.use,4,2004-01-20T00:00:00+00:00,beneficiary,discovery,20.proofB,unrelated relay scheduling fault resolved
+20,20.missA,6,2006-01-19T00:00:00+00:00,solver-A,failed,20.child,no replicated effect
+21,21.obs,0,2000-01-22T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 21
+21,21.A,0,2000-01-22T00:00:00+00:00,author-A,asked,21.obs,Does pre-acceptance vibration predict later wear?
+21,21.T,1,2001-01-21T00:00:00+00:00,translator,reformulation,21.A,Compare spectral onset and service records
+21,21.I,1,2001-01-21T00:00:00+00:00,sponsor,opened,21.T,one funded bench test
+21,21.failure,1,2001-01-21T00:00:00+00:00,investigator,failed,21.I,wear record inconclusive
+21,21.B,1,2001-01-21T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+21,21.surprise,2,2002-01-21T00:00:00+00:00,investigator,observation,21.failure,phase drift also present in a reference clock
+21,21.child,2,2002-01-21T00:00:00+00:00,investigator,asked,21.surprise,Can phase drift predict loss of synchronization?
+21,21.IB,2,2002-01-21T00:00:00+00:00,other team,opened,21.B,independent synchronization test
+21,21.missA,6,2006-01-20T00:00:00+00:00,solver-A,failed,21.child,no replicated effect
+21,21.proofB,6,2006-01-20T00:00:00+00:00,solver-B,resolved,21.IB,independent test result
+21,21.use,7,2007-01-20T00:00:00+00:00,beneficiary,discovery,21.proofB,unrelated relay scheduling fault resolved
+22,22.obs,0,2000-01-23T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 22
+22,22.A,0,2000-01-23T00:00:00+00:00,author-A,asked,22.obs,Does pre-acceptance vibration predict later wear?
+22,22.T,1,2001-01-22T00:00:00+00:00,translator,reformulation,22.A,Compare spectral onset and service records
+22,22.I,1,2001-01-22T00:00:00+00:00,sponsor,opened,22.T,one funded bench test
+22,22.failure,1,2001-01-22T00:00:00+00:00,investigator,failed,22.I,wear record inconclusive
+22,22.B,1,2001-01-22T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+22,22.surprise,2,2002-01-22T00:00:00+00:00,investigator,observation,22.failure,phase drift also present in a reference clock
+22,22.child,2,2002-01-22T00:00:00+00:00,investigator,asked,22.surprise,Can phase drift predict loss of synchronization?
+22,22.IB,2,2002-01-22T00:00:00+00:00,other team,opened,22.B,independent synchronization test
+22,22.missB,5,2005-01-21T00:00:00+00:00,solver-B,failed,22.IB,independent test result
+22,22.missA,6,2006-01-21T00:00:00+00:00,solver-A,failed,22.child,no replicated effect
+23,23.obs,0,2000-01-24T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 23
+23,23.A,0,2000-01-24T00:00:00+00:00,author-A,asked,23.obs,Does pre-acceptance vibration predict later wear?
+23,23.T,1,2001-01-23T00:00:00+00:00,translator,reformulation,23.A,Compare spectral onset and service records
+23,23.I,1,2001-01-23T00:00:00+00:00,sponsor,opened,23.T,one funded bench test
+23,23.failure,1,2001-01-23T00:00:00+00:00,investigator,failed,23.I,wear record inconclusive
+23,23.B,1,2001-01-23T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+23,23.surprise,2,2002-01-23T00:00:00+00:00,investigator,observation,23.failure,phase drift also present in a reference clock
+23,23.child,2,2002-01-23T00:00:00+00:00,investigator,asked,23.surprise,Can phase drift predict loss of synchronization?
+23,23.IB,2,2002-01-23T00:00:00+00:00,other team,opened,23.B,independent synchronization test
+23,23.proofA,3,2003-01-23T00:00:00+00:00,solver-A,resolved,23.child,clock drift test reproduced
+23,23.proofB,4,2004-01-23T00:00:00+00:00,solver-B,resolved,23.IB,independent test result
+23,23.use,4,2004-01-23T00:00:00+00:00,beneficiary,discovery,23.proofA,unrelated relay scheduling fault resolved
+24,24.obs,0,2000-01-25T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 24
+24,24.A,0,2000-01-25T00:00:00+00:00,author-A,asked,24.obs,Does pre-acceptance vibration predict later wear?
+24,24.T,1,2001-01-24T00:00:00+00:00,translator,reformulation,24.A,Compare spectral onset and service records
+24,24.I,1,2001-01-24T00:00:00+00:00,sponsor,opened,24.T,one funded bench test
+24,24.failure,1,2001-01-24T00:00:00+00:00,investigator,failed,24.I,wear record inconclusive
+24,24.B,1,2001-01-24T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+24,24.surprise,2,2002-01-24T00:00:00+00:00,investigator,observation,24.failure,phase drift also present in a reference clock
+24,24.child,2,2002-01-24T00:00:00+00:00,investigator,asked,24.surprise,Can phase drift predict loss of synchronization?
+24,24.IB,2,2002-01-24T00:00:00+00:00,other team,opened,24.B,independent synchronization test
+24,24.proofA,4,2004-01-24T00:00:00+00:00,solver-A,resolved,24.child,clock drift test reproduced
+24,24.missB,4,2004-01-24T00:00:00+00:00,solver-B,failed,24.IB,independent test result
+24,24.use,5,2005-01-23T00:00:00+00:00,beneficiary,discovery,24.proofA,unrelated relay scheduling fault resolved
+25,25.obs,0,2000-01-26T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 25
+25,25.A,0,2000-01-26T00:00:00+00:00,author-A,asked,25.obs,Does pre-acceptance vibration predict later wear?
+25,25.T,1,2001-01-25T00:00:00+00:00,translator,reformulation,25.A,Compare spectral onset and service records
+25,25.I,1,2001-01-25T00:00:00+00:00,sponsor,opened,25.T,one funded bench test
+25,25.failure,1,2001-01-25T00:00:00+00:00,investigator,failed,25.I,wear record inconclusive
+25,25.B,1,2001-01-25T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+25,25.surprise,2,2002-01-25T00:00:00+00:00,investigator,observation,25.failure,phase drift also present in a reference clock
+25,25.child,2,2002-01-25T00:00:00+00:00,investigator,asked,25.surprise,Can phase drift predict loss of synchronization?
+25,25.IB,2,2002-01-25T00:00:00+00:00,other team,opened,25.B,independent synchronization test
+25,25.proofA,3,2003-01-25T00:00:00+00:00,solver-A,resolved,25.child,clock drift test reproduced
+25,25.use,4,2004-01-25T00:00:00+00:00,beneficiary,discovery,25.proofA,unrelated relay scheduling fault resolved
+25,25.proofB,5,2005-01-24T00:00:00+00:00,solver-B,resolved,25.IB,independent test result
+26,26.obs,0,2000-01-27T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 26
+26,26.A,0,2000-01-27T00:00:00+00:00,author-A,asked,26.obs,Does pre-acceptance vibration predict later wear?
+26,26.T,1,2001-01-26T00:00:00+00:00,translator,reformulation,26.A,Compare spectral onset and service records
+26,26.I,1,2001-01-26T00:00:00+00:00,sponsor,opened,26.T,one funded bench test
+26,26.failure,1,2001-01-26T00:00:00+00:00,investigator,failed,26.I,wear record inconclusive
+26,26.B,1,2001-01-26T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+26,26.surprise,2,2002-01-26T00:00:00+00:00,investigator,observation,26.failure,phase drift also present in a reference clock
+26,26.child,2,2002-01-26T00:00:00+00:00,investigator,asked,26.surprise,Can phase drift predict loss of synchronization?
+26,26.IB,2,2002-01-26T00:00:00+00:00,other team,opened,26.B,independent synchronization test
+26,26.proofA,3,2003-01-26T00:00:00+00:00,solver-A,resolved,26.child,clock drift test reproduced
+26,26.use,4,2004-01-26T00:00:00+00:00,beneficiary,discovery,26.proofA,unrelated relay scheduling fault resolved
+26,26.missB,6,2006-01-25T00:00:00+00:00,solver-B,failed,26.IB,independent test result
+27,27.obs,0,2000-01-28T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 27
+27,27.A,0,2000-01-28T00:00:00+00:00,author-A,asked,27.obs,Does pre-acceptance vibration predict later wear?
+27,27.T,1,2001-01-27T00:00:00+00:00,translator,reformulation,27.A,Compare spectral onset and service records
+27,27.I,1,2001-01-27T00:00:00+00:00,sponsor,opened,27.T,one funded bench test
+27,27.failure,1,2001-01-27T00:00:00+00:00,investigator,failed,27.I,wear record inconclusive
+27,27.B,1,2001-01-27T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+27,27.surprise,2,2002-01-27T00:00:00+00:00,investigator,observation,27.failure,phase drift also present in a reference clock
+27,27.child,2,2002-01-27T00:00:00+00:00,investigator,asked,27.surprise,Can phase drift predict loss of synchronization?
+27,27.IB,2,2002-01-27T00:00:00+00:00,other team,opened,27.B,independent synchronization test
+27,27.proofA,5,2005-01-26T00:00:00+00:00,solver-A,resolved,27.child,clock drift test reproduced
+27,27.proofB,6,2006-01-26T00:00:00+00:00,solver-B,resolved,27.IB,independent test result
+27,27.use,6,2006-01-26T00:00:00+00:00,beneficiary,discovery,27.proofA,unrelated relay scheduling fault resolved
+28,28.obs,0,2000-01-29T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 28
+28,28.A,0,2000-01-29T00:00:00+00:00,author-A,asked,28.obs,Does pre-acceptance vibration predict later wear?
+28,28.T,1,2001-01-28T00:00:00+00:00,translator,reformulation,28.A,Compare spectral onset and service records
+28,28.I,1,2001-01-28T00:00:00+00:00,sponsor,opened,28.T,one funded bench test
+28,28.failure,1,2001-01-28T00:00:00+00:00,investigator,failed,28.I,wear record inconclusive
+28,28.B,1,2001-01-28T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+28,28.surprise,2,2002-01-28T00:00:00+00:00,investigator,observation,28.failure,phase drift also present in a reference clock
+28,28.child,2,2002-01-28T00:00:00+00:00,investigator,asked,28.surprise,Can phase drift predict loss of synchronization?
+28,28.IB,2,2002-01-28T00:00:00+00:00,other team,opened,28.B,independent synchronization test
+28,28.proofB,3,2003-01-28T00:00:00+00:00,solver-B,resolved,28.IB,independent test result
+28,28.proofA,4,2004-01-28T00:00:00+00:00,solver-A,resolved,28.child,clock drift test reproduced
+28,28.use,4,2004-01-28T00:00:00+00:00,beneficiary,discovery,28.proofB,unrelated relay scheduling fault resolved
+29,29.obs,0,2000-01-30T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 29
+29,29.A,0,2000-01-30T00:00:00+00:00,author-A,asked,29.obs,Does pre-acceptance vibration predict later wear?
+29,29.T,1,2001-01-29T00:00:00+00:00,translator,reformulation,29.A,Compare spectral onset and service records
+29,29.I,1,2001-01-29T00:00:00+00:00,sponsor,opened,29.T,one funded bench test
+29,29.failure,1,2001-01-29T00:00:00+00:00,investigator,failed,29.I,wear record inconclusive
+29,29.surprise,2,2002-01-29T00:00:00+00:00,investigator,observation,29.failure,phase drift also present in a reference clock
+29,29.child,2,2002-01-29T00:00:00+00:00,investigator,asked,29.surprise,Can phase drift predict loss of synchronization?
+29,29.proofA,3,2003-01-29T00:00:00+00:00,solver-A,resolved,29.child,clock drift test reproduced
+29,29.use,4,2004-01-29T00:00:00+00:00,beneficiary,discovery,29.proofA,unrelated relay scheduling fault resolved
+30,30.obs,0,2000-01-31T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 30
+30,30.A,0,2000-01-31T00:00:00+00:00,author-A,asked,30.obs,Does pre-acceptance vibration predict later wear?
+30,30.T,1,2001-01-30T00:00:00+00:00,translator,reformulation,30.A,Compare spectral onset and service records
+30,30.I,1,2001-01-30T00:00:00+00:00,sponsor,opened,30.T,one funded bench test
+30,30.failure,1,2001-01-30T00:00:00+00:00,investigator,failed,30.I,wear record inconclusive
+30,30.surprise,2,2002-01-30T00:00:00+00:00,investigator,observation,30.failure,phase drift also present in a reference clock
+30,30.child,2,2002-01-30T00:00:00+00:00,investigator,asked,30.surprise,Can phase drift predict loss of synchronization?
+30,30.missA,6,2006-01-29T00:00:00+00:00,solver-A,failed,30.child,no replicated effect
+31,31.obs,0,2000-02-01T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 31
+31,31.A,0,2000-02-01T00:00:00+00:00,author-A,asked,31.obs,Does pre-acceptance vibration predict later wear?
+31,31.T,1,2001-01-31T00:00:00+00:00,translator,reformulation,31.A,Compare spectral onset and service records
+31,31.I,1,2001-01-31T00:00:00+00:00,sponsor,opened,31.T,one funded bench test
+31,31.failure,1,2001-01-31T00:00:00+00:00,investigator,failed,31.I,wear record inconclusive
+31,31.B,1,2001-01-31T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+31,31.surprise,2,2002-01-31T00:00:00+00:00,investigator,observation,31.failure,phase drift also present in a reference clock
+31,31.child,2,2002-01-31T00:00:00+00:00,investigator,asked,31.surprise,Can phase drift predict loss of synchronization?
+31,31.IB,2,2002-01-31T00:00:00+00:00,other team,opened,31.B,independent synchronization test
+31,31.proofA,3,2003-01-31T00:00:00+00:00,solver-A,resolved,31.child,clock drift test reproduced
+31,31.missB,4,2004-01-31T00:00:00+00:00,solver-B,failed,31.IB,independent test result
+31,31.use,4,2004-01-31T00:00:00+00:00,beneficiary,discovery,31.proofA,unrelated relay scheduling fault resolved
+32,32.obs,0,2000-02-02T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 32
+32,32.A,0,2000-02-02T00:00:00+00:00,author-A,asked,32.obs,Does pre-acceptance vibration predict later wear?
+32,32.T,1,2001-02-01T00:00:00+00:00,translator,reformulation,32.A,Compare spectral onset and service records
+32,32.I,1,2001-02-01T00:00:00+00:00,sponsor,opened,32.T,one funded bench test
+32,32.failure,1,2001-02-01T00:00:00+00:00,investigator,failed,32.I,wear record inconclusive
+32,32.B,1,2001-02-01T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+32,32.surprise,2,2002-02-01T00:00:00+00:00,investigator,observation,32.failure,phase drift also present in a reference clock
+32,32.child,2,2002-02-01T00:00:00+00:00,investigator,asked,32.surprise,Can phase drift predict loss of synchronization?
+32,32.IB,2,2002-02-01T00:00:00+00:00,other team,opened,32.B,independent synchronization test
+32,32.proofA,4,2004-02-01T00:00:00+00:00,solver-A,resolved,32.child,clock drift test reproduced
+32,32.proofB,5,2005-01-31T00:00:00+00:00,solver-B,resolved,32.IB,independent test result
+32,32.use,5,2005-01-31T00:00:00+00:00,beneficiary,discovery,32.proofA,unrelated relay scheduling fault resolved
+33,33.obs,0,2000-02-03T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 33
+33,33.A,0,2000-02-03T00:00:00+00:00,author-A,asked,33.obs,Does pre-acceptance vibration predict later wear?
+33,33.T,1,2001-02-02T00:00:00+00:00,translator,reformulation,33.A,Compare spectral onset and service records
+33,33.I,1,2001-02-02T00:00:00+00:00,sponsor,opened,33.T,one funded bench test
+33,33.failure,1,2001-02-02T00:00:00+00:00,investigator,failed,33.I,wear record inconclusive
+33,33.B,1,2001-02-02T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+33,33.surprise,2,2002-02-02T00:00:00+00:00,investigator,observation,33.failure,phase drift also present in a reference clock
+33,33.child,2,2002-02-02T00:00:00+00:00,investigator,asked,33.surprise,Can phase drift predict loss of synchronization?
+33,33.IB,2,2002-02-02T00:00:00+00:00,other team,opened,33.B,independent synchronization test
+33,33.proofB,4,2004-02-02T00:00:00+00:00,solver-B,resolved,33.IB,independent test result
+33,33.proofA,5,2005-02-01T00:00:00+00:00,solver-A,resolved,33.child,clock drift test reproduced
+33,33.use,5,2005-02-01T00:00:00+00:00,beneficiary,discovery,33.proofB,unrelated relay scheduling fault resolved
+34,34.obs,0,2000-02-04T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 34
+34,34.A,0,2000-02-04T00:00:00+00:00,author-A,asked,34.obs,Does pre-acceptance vibration predict later wear?
+34,34.T,1,2001-02-03T00:00:00+00:00,translator,reformulation,34.A,Compare spectral onset and service records
+34,34.I,1,2001-02-03T00:00:00+00:00,sponsor,opened,34.T,one funded bench test
+34,34.failure,1,2001-02-03T00:00:00+00:00,investigator,failed,34.I,wear record inconclusive
+34,34.B,1,2001-02-03T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+34,34.surprise,2,2002-02-03T00:00:00+00:00,investigator,observation,34.failure,phase drift also present in a reference clock
+34,34.child,2,2002-02-03T00:00:00+00:00,investigator,asked,34.surprise,Can phase drift predict loss of synchronization?
+34,34.IB,2,2002-02-03T00:00:00+00:00,other team,opened,34.B,independent synchronization test
+34,34.proofA,4,2004-02-03T00:00:00+00:00,solver-A,resolved,34.child,clock drift test reproduced
+34,34.missB,5,2005-02-02T00:00:00+00:00,solver-B,failed,34.IB,independent test result
+34,34.use,5,2005-02-02T00:00:00+00:00,beneficiary,discovery,34.proofA,unrelated relay scheduling fault resolved
+35,35.obs,0,2000-02-05T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 35
+35,35.A,0,2000-02-05T00:00:00+00:00,author-A,asked,35.obs,Does pre-acceptance vibration predict later wear?
+35,35.T,1,2001-02-04T00:00:00+00:00,translator,reformulation,35.A,Compare spectral onset and service records
+35,35.I,1,2001-02-04T00:00:00+00:00,sponsor,opened,35.T,one funded bench test
+35,35.failure,1,2001-02-04T00:00:00+00:00,investigator,failed,35.I,wear record inconclusive
+35,35.surprise,2,2002-02-04T00:00:00+00:00,investigator,observation,35.failure,phase drift also present in a reference clock
+35,35.child,2,2002-02-04T00:00:00+00:00,investigator,asked,35.surprise,Can phase drift predict loss of synchronization?
+35,35.proofA,5,2005-02-03T00:00:00+00:00,solver-A,resolved,35.child,clock drift test reproduced
+35,35.use,6,2006-02-03T00:00:00+00:00,beneficiary,discovery,35.proofA,unrelated relay scheduling fault resolved
+36,36.obs,0,2000-02-06T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 36
+36,36.A,0,2000-02-06T00:00:00+00:00,author-A,asked,36.obs,Does pre-acceptance vibration predict later wear?
+36,36.T,1,2001-02-05T00:00:00+00:00,translator,reformulation,36.A,Compare spectral onset and service records
+36,36.I,1,2001-02-05T00:00:00+00:00,sponsor,opened,36.T,one funded bench test
+36,36.failure,1,2001-02-05T00:00:00+00:00,investigator,failed,36.I,wear record inconclusive
+36,36.surprise,2,2002-02-05T00:00:00+00:00,investigator,observation,36.failure,phase drift also present in a reference clock
+36,36.child,2,2002-02-05T00:00:00+00:00,investigator,asked,36.surprise,Can phase drift predict loss of synchronization?
+36,36.proofA,6,2006-02-04T00:00:00+00:00,solver-A,resolved,36.child,clock drift test reproduced
+36,36.use,7,2007-02-04T00:00:00+00:00,beneficiary,discovery,36.proofA,unrelated relay scheduling fault resolved
+37,37.obs,0,2000-02-07T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 37
+37,37.A,0,2000-02-07T00:00:00+00:00,author-A,asked,37.obs,Does pre-acceptance vibration predict later wear?
+37,37.T,1,2001-02-06T00:00:00+00:00,translator,reformulation,37.A,Compare spectral onset and service records
+37,37.I,1,2001-02-06T00:00:00+00:00,sponsor,opened,37.T,one funded bench test
+37,37.failure,1,2001-02-06T00:00:00+00:00,investigator,failed,37.I,wear record inconclusive
+37,37.surprise,2,2002-02-06T00:00:00+00:00,investigator,observation,37.failure,phase drift also present in a reference clock
+37,37.child,2,2002-02-06T00:00:00+00:00,investigator,asked,37.surprise,Can phase drift predict loss of synchronization?
+37,37.proofA,3,2003-02-06T00:00:00+00:00,solver-A,resolved,37.child,clock drift test reproduced
+37,37.use,4,2004-02-06T00:00:00+00:00,beneficiary,discovery,37.proofA,unrelated relay scheduling fault resolved
+38,38.obs,0,2000-02-08T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 38
+38,38.A,0,2000-02-08T00:00:00+00:00,author-A,asked,38.obs,Does pre-acceptance vibration predict later wear?
+38,38.T,1,2001-02-07T00:00:00+00:00,translator,reformulation,38.A,Compare spectral onset and service records
+38,38.I,1,2001-02-07T00:00:00+00:00,sponsor,opened,38.T,one funded bench test
+38,38.failure,1,2001-02-07T00:00:00+00:00,investigator,failed,38.I,wear record inconclusive
+38,38.B,1,2001-02-07T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+38,38.surprise,2,2002-02-07T00:00:00+00:00,investigator,observation,38.failure,phase drift also present in a reference clock
+38,38.child,2,2002-02-07T00:00:00+00:00,investigator,asked,38.surprise,Can phase drift predict loss of synchronization?
+38,38.IB,2,2002-02-07T00:00:00+00:00,other team,opened,38.B,independent synchronization test
+38,38.proofA,5,2005-02-06T00:00:00+00:00,solver-A,resolved,38.child,clock drift test reproduced
+38,38.proofB,6,2006-02-06T00:00:00+00:00,solver-B,resolved,38.IB,independent test result
+38,38.use,6,2006-02-06T00:00:00+00:00,beneficiary,discovery,38.proofA,unrelated relay scheduling fault resolved
+39,39.obs,0,2000-02-09T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 39
+39,39.A,0,2000-02-09T00:00:00+00:00,author-A,asked,39.obs,Does pre-acceptance vibration predict later wear?
+39,39.T,1,2001-02-08T00:00:00+00:00,translator,reformulation,39.A,Compare spectral onset and service records
+39,39.I,1,2001-02-08T00:00:00+00:00,sponsor,opened,39.T,one funded bench test
+39,39.failure,1,2001-02-08T00:00:00+00:00,investigator,failed,39.I,wear record inconclusive
+39,39.surprise,2,2002-02-08T00:00:00+00:00,investigator,observation,39.failure,phase drift also present in a reference clock
+39,39.child,2,2002-02-08T00:00:00+00:00,investigator,asked,39.surprise,Can phase drift predict loss of synchronization?
+39,39.proofA,4,2004-02-08T00:00:00+00:00,solver-A,resolved,39.child,clock drift test reproduced
+39,39.use,5,2005-02-07T00:00:00+00:00,beneficiary,discovery,39.proofA,unrelated relay scheduling fault resolved
+40,40.obs,0,2000-02-10T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 40
+40,40.A,0,2000-02-10T00:00:00+00:00,author-A,asked,40.obs,Does pre-acceptance vibration predict later wear?
+40,40.T,1,2001-02-09T00:00:00+00:00,translator,reformulation,40.A,Compare spectral onset and service records
+40,40.I,1,2001-02-09T00:00:00+00:00,sponsor,opened,40.T,one funded bench test
+40,40.failure,1,2001-02-09T00:00:00+00:00,investigator,failed,40.I,wear record inconclusive
+40,40.B,1,2001-02-09T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+40,40.surprise,2,2002-02-09T00:00:00+00:00,investigator,observation,40.failure,phase drift also present in a reference clock
+40,40.child,2,2002-02-09T00:00:00+00:00,investigator,asked,40.surprise,Can phase drift predict loss of synchronization?
+40,40.IB,2,2002-02-09T00:00:00+00:00,other team,opened,40.B,independent synchronization test
+40,40.proofB,4,2004-02-09T00:00:00+00:00,solver-B,resolved,40.IB,independent test result
+40,40.proofA,5,2005-02-08T00:00:00+00:00,solver-A,resolved,40.child,clock drift test reproduced
+40,40.use,5,2005-02-08T00:00:00+00:00,beneficiary,discovery,40.proofB,unrelated relay scheduling fault resolved
+41,41.obs,0,2000-02-11T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 41
+41,41.A,0,2000-02-11T00:00:00+00:00,author-A,asked,41.obs,Does pre-acceptance vibration predict later wear?
+41,41.T,1,2001-02-10T00:00:00+00:00,translator,reformulation,41.A,Compare spectral onset and service records
+41,41.I,1,2001-02-10T00:00:00+00:00,sponsor,opened,41.T,one funded bench test
+41,41.failure,1,2001-02-10T00:00:00+00:00,investigator,failed,41.I,wear record inconclusive
+41,41.B,1,2001-02-10T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+41,41.surprise,2,2002-02-10T00:00:00+00:00,investigator,observation,41.failure,phase drift also present in a reference clock
+41,41.child,2,2002-02-10T00:00:00+00:00,investigator,asked,41.surprise,Can phase drift predict loss of synchronization?
+41,41.IB,2,2002-02-10T00:00:00+00:00,other team,opened,41.B,independent synchronization test
+41,41.missB,3,2003-02-10T00:00:00+00:00,solver-B,failed,41.IB,independent test result
+41,41.missA,6,2006-02-09T00:00:00+00:00,solver-A,failed,41.child,no replicated effect
+42,42.obs,0,2000-02-12T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 42
+42,42.A,0,2000-02-12T00:00:00+00:00,author-A,asked,42.obs,Does pre-acceptance vibration predict later wear?
+42,42.T,1,2001-02-11T00:00:00+00:00,translator,reformulation,42.A,Compare spectral onset and service records
+42,42.I,1,2001-02-11T00:00:00+00:00,sponsor,opened,42.T,one funded bench test
+42,42.failure,1,2001-02-11T00:00:00+00:00,investigator,failed,42.I,wear record inconclusive
+42,42.surprise,2,2002-02-11T00:00:00+00:00,investigator,observation,42.failure,phase drift also present in a reference clock
+42,42.child,2,2002-02-11T00:00:00+00:00,investigator,asked,42.surprise,Can phase drift predict loss of synchronization?
+42,42.proofA,4,2004-02-11T00:00:00+00:00,solver-A,resolved,42.child,clock drift test reproduced
+42,42.use,5,2005-02-10T00:00:00+00:00,beneficiary,discovery,42.proofA,unrelated relay scheduling fault resolved
+43,43.obs,0,2000-02-13T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 43
+43,43.A,0,2000-02-13T00:00:00+00:00,author-A,asked,43.obs,Does pre-acceptance vibration predict later wear?
+43,43.T,1,2001-02-12T00:00:00+00:00,translator,reformulation,43.A,Compare spectral onset and service records
+43,43.I,1,2001-02-12T00:00:00+00:00,sponsor,opened,43.T,one funded bench test
+43,43.failure,1,2001-02-12T00:00:00+00:00,investigator,failed,43.I,wear record inconclusive
+43,43.B,1,2001-02-12T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+43,43.surprise,2,2002-02-12T00:00:00+00:00,investigator,observation,43.failure,phase drift also present in a reference clock
+43,43.child,2,2002-02-12T00:00:00+00:00,investigator,asked,43.surprise,Can phase drift predict loss of synchronization?
+43,43.IB,2,2002-02-12T00:00:00+00:00,other team,opened,43.B,independent synchronization test
+43,43.missA,6,2006-02-11T00:00:00+00:00,solver-A,failed,43.child,no replicated effect
+43,43.proofB,6,2006-02-11T00:00:00+00:00,solver-B,resolved,43.IB,independent test result
+43,43.use,7,2007-02-11T00:00:00+00:00,beneficiary,discovery,43.proofB,unrelated relay scheduling fault resolved
+44,44.obs,0,2000-02-14T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 44
+44,44.A,0,2000-02-14T00:00:00+00:00,author-A,asked,44.obs,Does pre-acceptance vibration predict later wear?
+44,44.T,1,2001-02-13T00:00:00+00:00,translator,reformulation,44.A,Compare spectral onset and service records
+44,44.I,1,2001-02-13T00:00:00+00:00,sponsor,opened,44.T,one funded bench test
+44,44.failure,1,2001-02-13T00:00:00+00:00,investigator,failed,44.I,wear record inconclusive
+44,44.surprise,2,2002-02-13T00:00:00+00:00,investigator,observation,44.failure,phase drift also present in a reference clock
+44,44.child,2,2002-02-13T00:00:00+00:00,investigator,asked,44.surprise,Can phase drift predict loss of synchronization?
+44,44.proofA,6,2006-02-12T00:00:00+00:00,solver-A,resolved,44.child,clock drift test reproduced
+44,44.use,7,2007-02-12T00:00:00+00:00,beneficiary,discovery,44.proofA,unrelated relay scheduling fault resolved
+45,45.obs,0,2000-02-15T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 45
+45,45.A,0,2000-02-15T00:00:00+00:00,author-A,asked,45.obs,Does pre-acceptance vibration predict later wear?
+45,45.T,1,2001-02-14T00:00:00+00:00,translator,reformulation,45.A,Compare spectral onset and service records
+45,45.I,1,2001-02-14T00:00:00+00:00,sponsor,opened,45.T,one funded bench test
+45,45.failure,1,2001-02-14T00:00:00+00:00,investigator,failed,45.I,wear record inconclusive
+45,45.B,1,2001-02-14T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+45,45.surprise,2,2002-02-14T00:00:00+00:00,investigator,observation,45.failure,phase drift also present in a reference clock
+45,45.child,2,2002-02-14T00:00:00+00:00,investigator,asked,45.surprise,Can phase drift predict loss of synchronization?
+45,45.IB,2,2002-02-14T00:00:00+00:00,other team,opened,45.B,independent synchronization test
+45,45.proofA,6,2006-02-13T00:00:00+00:00,solver-A,resolved,45.child,clock drift test reproduced
+45,45.proofB,6,2006-02-13T00:00:00+00:00,solver-B,resolved,45.IB,independent test result
+45,45.use,7,2007-02-13T00:00:00+00:00,beneficiary,discovery,45.proofA,unrelated relay scheduling fault resolved
+46,46.obs,0,2000-02-16T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 46
+46,46.A,0,2000-02-16T00:00:00+00:00,author-A,asked,46.obs,Does pre-acceptance vibration predict later wear?
+46,46.T,1,2001-02-15T00:00:00+00:00,translator,reformulation,46.A,Compare spectral onset and service records
+46,46.I,1,2001-02-15T00:00:00+00:00,sponsor,opened,46.T,one funded bench test
+46,46.failure,1,2001-02-15T00:00:00+00:00,investigator,failed,46.I,wear record inconclusive
+46,46.B,1,2001-02-15T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+46,46.surprise,2,2002-02-15T00:00:00+00:00,investigator,observation,46.failure,phase drift also present in a reference clock
+46,46.child,2,2002-02-15T00:00:00+00:00,investigator,asked,46.surprise,Can phase drift predict loss of synchronization?
+46,46.IB,2,2002-02-15T00:00:00+00:00,other team,opened,46.B,independent synchronization test
+46,46.proofB,5,2005-02-14T00:00:00+00:00,solver-B,resolved,46.IB,independent test result
+46,46.proofA,6,2006-02-14T00:00:00+00:00,solver-A,resolved,46.child,clock drift test reproduced
+46,46.use,6,2006-02-14T00:00:00+00:00,beneficiary,discovery,46.proofB,unrelated relay scheduling fault resolved
+47,47.obs,0,2000-02-17T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 47
+47,47.A,0,2000-02-17T00:00:00+00:00,author-A,asked,47.obs,Does pre-acceptance vibration predict later wear?
+47,47.T,1,2001-02-16T00:00:00+00:00,translator,reformulation,47.A,Compare spectral onset and service records
+47,47.I,1,2001-02-16T00:00:00+00:00,sponsor,opened,47.T,one funded bench test
+47,47.failure,1,2001-02-16T00:00:00+00:00,investigator,failed,47.I,wear record inconclusive
+47,47.surprise,2,2002-02-16T00:00:00+00:00,investigator,observation,47.failure,phase drift also present in a reference clock
+47,47.child,2,2002-02-16T00:00:00+00:00,investigator,asked,47.surprise,Can phase drift predict loss of synchronization?
+47,47.proofA,6,2006-02-15T00:00:00+00:00,solver-A,resolved,47.child,clock drift test reproduced
+47,47.use,7,2007-02-15T00:00:00+00:00,beneficiary,discovery,47.proofA,unrelated relay scheduling fault resolved
+48,48.obs,0,2000-02-18T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 48
+48,48.A,0,2000-02-18T00:00:00+00:00,author-A,asked,48.obs,Does pre-acceptance vibration predict later wear?
+48,48.T,1,2001-02-17T00:00:00+00:00,translator,reformulation,48.A,Compare spectral onset and service records
+48,48.I,1,2001-02-17T00:00:00+00:00,sponsor,opened,48.T,one funded bench test
+48,48.failure,1,2001-02-17T00:00:00+00:00,investigator,failed,48.I,wear record inconclusive
+48,48.B,1,2001-02-17T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+48,48.surprise,2,2002-02-17T00:00:00+00:00,investigator,observation,48.failure,phase drift also present in a reference clock
+48,48.child,2,2002-02-17T00:00:00+00:00,investigator,asked,48.surprise,Can phase drift predict loss of synchronization?
+48,48.IB,2,2002-02-17T00:00:00+00:00,other team,opened,48.B,independent synchronization test
+48,48.proofB,4,2004-02-17T00:00:00+00:00,solver-B,resolved,48.IB,independent test result
+48,48.proofA,5,2005-02-16T00:00:00+00:00,solver-A,resolved,48.child,clock drift test reproduced
+48,48.use,5,2005-02-16T00:00:00+00:00,beneficiary,discovery,48.proofB,unrelated relay scheduling fault resolved
+49,49.obs,0,2000-02-19T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 49
+49,49.A,0,2000-02-19T00:00:00+00:00,author-A,asked,49.obs,Does pre-acceptance vibration predict later wear?
+49,49.T,1,2001-02-18T00:00:00+00:00,translator,reformulation,49.A,Compare spectral onset and service records
+49,49.I,1,2001-02-18T00:00:00+00:00,sponsor,opened,49.T,one funded bench test
+49,49.failure,1,2001-02-18T00:00:00+00:00,investigator,failed,49.I,wear record inconclusive
+49,49.surprise,2,2002-02-18T00:00:00+00:00,investigator,observation,49.failure,phase drift also present in a reference clock
+49,49.child,2,2002-02-18T00:00:00+00:00,investigator,asked,49.surprise,Can phase drift predict loss of synchronization?
+49,49.proofA,4,2004-02-18T00:00:00+00:00,solver-A,resolved,49.child,clock drift test reproduced
+49,49.use,5,2005-02-17T00:00:00+00:00,beneficiary,discovery,49.proofA,unrelated relay scheduling fault resolved
+50,50.obs,0,2000-02-20T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 50
+50,50.A,0,2000-02-20T00:00:00+00:00,author-A,asked,50.obs,Does pre-acceptance vibration predict later wear?
+50,50.T,1,2001-02-19T00:00:00+00:00,translator,reformulation,50.A,Compare spectral onset and service records
+50,50.I,1,2001-02-19T00:00:00+00:00,sponsor,opened,50.T,one funded bench test
+50,50.failure,1,2001-02-19T00:00:00+00:00,investigator,failed,50.I,wear record inconclusive
+50,50.B,1,2001-02-19T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+50,50.surprise,2,2002-02-19T00:00:00+00:00,investigator,observation,50.failure,phase drift also present in a reference clock
+50,50.child,2,2002-02-19T00:00:00+00:00,investigator,asked,50.surprise,Can phase drift predict loss of synchronization?
+50,50.IB,2,2002-02-19T00:00:00+00:00,other team,opened,50.B,independent synchronization test
+50,50.proofA,3,2003-02-19T00:00:00+00:00,solver-A,resolved,50.child,clock drift test reproduced
+50,50.proofB,3,2003-02-19T00:00:00+00:00,solver-B,resolved,50.IB,independent test result
+50,50.use,4,2004-02-19T00:00:00+00:00,beneficiary,discovery,50.proofA,unrelated relay scheduling fault resolved
+51,51.obs,0,2000-02-21T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 51
+51,51.A,0,2000-02-21T00:00:00+00:00,author-A,asked,51.obs,Does pre-acceptance vibration predict later wear?
+51,51.T,1,2001-02-20T00:00:00+00:00,translator,reformulation,51.A,Compare spectral onset and service records
+51,51.I,1,2001-02-20T00:00:00+00:00,sponsor,opened,51.T,one funded bench test
+51,51.failure,1,2001-02-20T00:00:00+00:00,investigator,failed,51.I,wear record inconclusive
+51,51.B,1,2001-02-20T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+51,51.surprise,2,2002-02-20T00:00:00+00:00,investigator,observation,51.failure,phase drift also present in a reference clock
+51,51.child,2,2002-02-20T00:00:00+00:00,investigator,asked,51.surprise,Can phase drift predict loss of synchronization?
+51,51.IB,2,2002-02-20T00:00:00+00:00,other team,opened,51.B,independent synchronization test
+51,51.proofB,5,2005-02-19T00:00:00+00:00,solver-B,resolved,51.IB,independent test result
+51,51.proofA,6,2006-02-19T00:00:00+00:00,solver-A,resolved,51.child,clock drift test reproduced
+51,51.use,6,2006-02-19T00:00:00+00:00,beneficiary,discovery,51.proofB,unrelated relay scheduling fault resolved
+52,52.obs,0,2000-02-22T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 52
+52,52.A,0,2000-02-22T00:00:00+00:00,author-A,asked,52.obs,Does pre-acceptance vibration predict later wear?
+52,52.T,1,2001-02-21T00:00:00+00:00,translator,reformulation,52.A,Compare spectral onset and service records
+52,52.I,1,2001-02-21T00:00:00+00:00,sponsor,opened,52.T,one funded bench test
+52,52.failure,1,2001-02-21T00:00:00+00:00,investigator,failed,52.I,wear record inconclusive
+52,52.surprise,2,2002-02-21T00:00:00+00:00,investigator,observation,52.failure,phase drift also present in a reference clock
+52,52.child,2,2002-02-21T00:00:00+00:00,investigator,asked,52.surprise,Can phase drift predict loss of synchronization?
+52,52.missA,6,2006-02-20T00:00:00+00:00,solver-A,failed,52.child,no replicated effect
+53,53.obs,0,2000-02-23T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 53
+53,53.A,0,2000-02-23T00:00:00+00:00,author-A,asked,53.obs,Does pre-acceptance vibration predict later wear?
+53,53.T,1,2001-02-22T00:00:00+00:00,translator,reformulation,53.A,Compare spectral onset and service records
+53,53.I,1,2001-02-22T00:00:00+00:00,sponsor,opened,53.T,one funded bench test
+53,53.failure,1,2001-02-22T00:00:00+00:00,investigator,failed,53.I,wear record inconclusive
+53,53.surprise,2,2002-02-22T00:00:00+00:00,investigator,observation,53.failure,phase drift also present in a reference clock
+53,53.child,2,2002-02-22T00:00:00+00:00,investigator,asked,53.surprise,Can phase drift predict loss of synchronization?
+53,53.proofA,4,2004-02-22T00:00:00+00:00,solver-A,resolved,53.child,clock drift test reproduced
+53,53.use,5,2005-02-21T00:00:00+00:00,beneficiary,discovery,53.proofA,unrelated relay scheduling fault resolved
+54,54.obs,0,2000-02-24T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 54
+54,54.A,0,2000-02-24T00:00:00+00:00,author-A,asked,54.obs,Does pre-acceptance vibration predict later wear?
+54,54.T,1,2001-02-23T00:00:00+00:00,translator,reformulation,54.A,Compare spectral onset and service records
+54,54.I,1,2001-02-23T00:00:00+00:00,sponsor,opened,54.T,one funded bench test
+54,54.failure,1,2001-02-23T00:00:00+00:00,investigator,failed,54.I,wear record inconclusive
+54,54.B,1,2001-02-23T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+54,54.surprise,2,2002-02-23T00:00:00+00:00,investigator,observation,54.failure,phase drift also present in a reference clock
+54,54.child,2,2002-02-23T00:00:00+00:00,investigator,asked,54.surprise,Can phase drift predict loss of synchronization?
+54,54.IB,2,2002-02-23T00:00:00+00:00,other team,opened,54.B,independent synchronization test
+54,54.proofA,3,2003-02-23T00:00:00+00:00,solver-A,resolved,54.child,clock drift test reproduced
+54,54.use,4,2004-02-23T00:00:00+00:00,beneficiary,discovery,54.proofA,unrelated relay scheduling fault resolved
+54,54.proofB,6,2006-02-22T00:00:00+00:00,solver-B,resolved,54.IB,independent test result
+55,55.obs,0,2000-02-25T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 55
+55,55.A,0,2000-02-25T00:00:00+00:00,author-A,asked,55.obs,Does pre-acceptance vibration predict later wear?
+55,55.T,1,2001-02-24T00:00:00+00:00,translator,reformulation,55.A,Compare spectral onset and service records
+55,55.I,1,2001-02-24T00:00:00+00:00,sponsor,opened,55.T,one funded bench test
+55,55.failure,1,2001-02-24T00:00:00+00:00,investigator,failed,55.I,wear record inconclusive
+55,55.B,1,2001-02-24T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+55,55.surprise,2,2002-02-24T00:00:00+00:00,investigator,observation,55.failure,phase drift also present in a reference clock
+55,55.child,2,2002-02-24T00:00:00+00:00,investigator,asked,55.surprise,Can phase drift predict loss of synchronization?
+55,55.IB,2,2002-02-24T00:00:00+00:00,other team,opened,55.B,independent synchronization test
+55,55.missB,5,2005-02-23T00:00:00+00:00,solver-B,failed,55.IB,independent test result
+55,55.missA,6,2006-02-23T00:00:00+00:00,solver-A,failed,55.child,no replicated effect
+56,56.obs,0,2000-02-26T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 56
+56,56.A,0,2000-02-26T00:00:00+00:00,author-A,asked,56.obs,Does pre-acceptance vibration predict later wear?
+56,56.T,1,2001-02-25T00:00:00+00:00,translator,reformulation,56.A,Compare spectral onset and service records
+56,56.I,1,2001-02-25T00:00:00+00:00,sponsor,opened,56.T,one funded bench test
+56,56.failure,1,2001-02-25T00:00:00+00:00,investigator,failed,56.I,wear record inconclusive
+56,56.surprise,2,2002-02-25T00:00:00+00:00,investigator,observation,56.failure,phase drift also present in a reference clock
+56,56.child,2,2002-02-25T00:00:00+00:00,investigator,asked,56.surprise,Can phase drift predict loss of synchronization?
+56,56.proofA,3,2003-02-25T00:00:00+00:00,solver-A,resolved,56.child,clock drift test reproduced
+56,56.use,4,2004-02-25T00:00:00+00:00,beneficiary,discovery,56.proofA,unrelated relay scheduling fault resolved
+57,57.obs,0,2000-02-27T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 57
+57,57.A,0,2000-02-27T00:00:00+00:00,author-A,asked,57.obs,Does pre-acceptance vibration predict later wear?
+57,57.T,1,2001-02-26T00:00:00+00:00,translator,reformulation,57.A,Compare spectral onset and service records
+57,57.I,1,2001-02-26T00:00:00+00:00,sponsor,opened,57.T,one funded bench test
+57,57.failure,1,2001-02-26T00:00:00+00:00,investigator,failed,57.I,wear record inconclusive
+57,57.B,1,2001-02-26T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+57,57.surprise,2,2002-02-26T00:00:00+00:00,investigator,observation,57.failure,phase drift also present in a reference clock
+57,57.child,2,2002-02-26T00:00:00+00:00,investigator,asked,57.surprise,Can phase drift predict loss of synchronization?
+57,57.IB,2,2002-02-26T00:00:00+00:00,other team,opened,57.B,independent synchronization test
+57,57.proofB,4,2004-02-26T00:00:00+00:00,solver-B,resolved,57.IB,independent test result
+57,57.proofA,5,2005-02-25T00:00:00+00:00,solver-A,resolved,57.child,clock drift test reproduced
+57,57.use,5,2005-02-25T00:00:00+00:00,beneficiary,discovery,57.proofB,unrelated relay scheduling fault resolved
+58,58.obs,0,2000-02-28T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 58
+58,58.A,0,2000-02-28T00:00:00+00:00,author-A,asked,58.obs,Does pre-acceptance vibration predict later wear?
+58,58.T,1,2001-02-27T00:00:00+00:00,translator,reformulation,58.A,Compare spectral onset and service records
+58,58.I,1,2001-02-27T00:00:00+00:00,sponsor,opened,58.T,one funded bench test
+58,58.failure,1,2001-02-27T00:00:00+00:00,investigator,failed,58.I,wear record inconclusive
+58,58.B,1,2001-02-27T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+58,58.surprise,2,2002-02-27T00:00:00+00:00,investigator,observation,58.failure,phase drift also present in a reference clock
+58,58.child,2,2002-02-27T00:00:00+00:00,investigator,asked,58.surprise,Can phase drift predict loss of synchronization?
+58,58.IB,2,2002-02-27T00:00:00+00:00,other team,opened,58.B,independent synchronization test
+58,58.proofA,3,2003-02-27T00:00:00+00:00,solver-A,resolved,58.child,clock drift test reproduced
+58,58.use,4,2004-02-27T00:00:00+00:00,beneficiary,discovery,58.proofA,unrelated relay scheduling fault resolved
+58,58.missB,6,2006-02-26T00:00:00+00:00,solver-B,failed,58.IB,independent test result
+59,59.obs,0,2000-02-29T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 59
+59,59.A,0,2000-02-29T00:00:00+00:00,author-A,asked,59.obs,Does pre-acceptance vibration predict later wear?
+59,59.T,1,2001-02-28T00:00:00+00:00,translator,reformulation,59.A,Compare spectral onset and service records
+59,59.I,1,2001-02-28T00:00:00+00:00,sponsor,opened,59.T,one funded bench test
+59,59.failure,1,2001-02-28T00:00:00+00:00,investigator,failed,59.I,wear record inconclusive
+59,59.surprise,2,2002-02-28T00:00:00+00:00,investigator,observation,59.failure,phase drift also present in a reference clock
+59,59.child,2,2002-02-28T00:00:00+00:00,investigator,asked,59.surprise,Can phase drift predict loss of synchronization?
+59,59.proofA,3,2003-02-28T00:00:00+00:00,solver-A,resolved,59.child,clock drift test reproduced
+59,59.use,4,2004-02-28T00:00:00+00:00,beneficiary,discovery,59.proofA,unrelated relay scheduling fault resolved
+60,60.obs,0,2000-03-01T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 60
+60,60.A,0,2000-03-01T00:00:00+00:00,author-A,asked,60.obs,Does pre-acceptance vibration predict later wear?
+60,60.T,1,2001-03-01T00:00:00+00:00,translator,reformulation,60.A,Compare spectral onset and service records
+60,60.I,1,2001-03-01T00:00:00+00:00,sponsor,opened,60.T,one funded bench test
+60,60.failure,1,2001-03-01T00:00:00+00:00,investigator,failed,60.I,wear record inconclusive
+60,60.surprise,2,2002-03-01T00:00:00+00:00,investigator,observation,60.failure,phase drift also present in a reference clock
+60,60.child,2,2002-03-01T00:00:00+00:00,investigator,asked,60.surprise,Can phase drift predict loss of synchronization?
+60,60.missA,6,2006-02-28T00:00:00+00:00,solver-A,failed,60.child,no replicated effect
+61,61.obs,0,2000-03-02T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 61
+61,61.A,0,2000-03-02T00:00:00+00:00,author-A,asked,61.obs,Does pre-acceptance vibration predict later wear?
+61,61.T,1,2001-03-02T00:00:00+00:00,translator,reformulation,61.A,Compare spectral onset and service records
+61,61.I,1,2001-03-02T00:00:00+00:00,sponsor,opened,61.T,one funded bench test
+61,61.failure,1,2001-03-02T00:00:00+00:00,investigator,failed,61.I,wear record inconclusive
+61,61.surprise,2,2002-03-02T00:00:00+00:00,investigator,observation,61.failure,phase drift also present in a reference clock
+61,61.child,2,2002-03-02T00:00:00+00:00,investigator,asked,61.surprise,Can phase drift predict loss of synchronization?
+61,61.proofA,3,2003-03-02T00:00:00+00:00,solver-A,resolved,61.child,clock drift test reproduced
+61,61.use,4,2004-03-01T00:00:00+00:00,beneficiary,discovery,61.proofA,unrelated relay scheduling fault resolved
+62,62.obs,0,2000-03-03T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 62
+62,62.A,0,2000-03-03T00:00:00+00:00,author-A,asked,62.obs,Does pre-acceptance vibration predict later wear?
+62,62.T,1,2001-03-03T00:00:00+00:00,translator,reformulation,62.A,Compare spectral onset and service records
+62,62.I,1,2001-03-03T00:00:00+00:00,sponsor,opened,62.T,one funded bench test
+62,62.failure,1,2001-03-03T00:00:00+00:00,investigator,failed,62.I,wear record inconclusive
+62,62.B,1,2001-03-03T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+62,62.surprise,2,2002-03-03T00:00:00+00:00,investigator,observation,62.failure,phase drift also present in a reference clock
+62,62.child,2,2002-03-03T00:00:00+00:00,investigator,asked,62.surprise,Can phase drift predict loss of synchronization?
+62,62.IB,2,2002-03-03T00:00:00+00:00,other team,opened,62.B,independent synchronization test
+62,62.proofA,5,2005-03-02T00:00:00+00:00,solver-A,resolved,62.child,clock drift test reproduced
+62,62.proofB,5,2005-03-02T00:00:00+00:00,solver-B,resolved,62.IB,independent test result
+62,62.use,6,2006-03-02T00:00:00+00:00,beneficiary,discovery,62.proofA,unrelated relay scheduling fault resolved
+63,63.obs,0,2000-03-04T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 63
+63,63.A,0,2000-03-04T00:00:00+00:00,author-A,asked,63.obs,Does pre-acceptance vibration predict later wear?
+63,63.T,1,2001-03-04T00:00:00+00:00,translator,reformulation,63.A,Compare spectral onset and service records
+63,63.I,1,2001-03-04T00:00:00+00:00,sponsor,opened,63.T,one funded bench test
+63,63.failure,1,2001-03-04T00:00:00+00:00,investigator,failed,63.I,wear record inconclusive
+63,63.B,1,2001-03-04T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+63,63.surprise,2,2002-03-04T00:00:00+00:00,investigator,observation,63.failure,phase drift also present in a reference clock
+63,63.child,2,2002-03-04T00:00:00+00:00,investigator,asked,63.surprise,Can phase drift predict loss of synchronization?
+63,63.IB,2,2002-03-04T00:00:00+00:00,other team,opened,63.B,independent synchronization test
+63,63.proofB,3,2003-03-04T00:00:00+00:00,solver-B,resolved,63.IB,independent test result
+63,63.use,4,2004-03-03T00:00:00+00:00,beneficiary,discovery,63.proofB,unrelated relay scheduling fault resolved
+63,63.proofA,5,2005-03-03T00:00:00+00:00,solver-A,resolved,63.child,clock drift test reproduced
+64,64.obs,0,2000-03-05T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 64
+64,64.A,0,2000-03-05T00:00:00+00:00,author-A,asked,64.obs,Does pre-acceptance vibration predict later wear?
+64,64.T,1,2001-03-05T00:00:00+00:00,translator,reformulation,64.A,Compare spectral onset and service records
+64,64.I,1,2001-03-05T00:00:00+00:00,sponsor,opened,64.T,one funded bench test
+64,64.failure,1,2001-03-05T00:00:00+00:00,investigator,failed,64.I,wear record inconclusive
+64,64.surprise,2,2002-03-05T00:00:00+00:00,investigator,observation,64.failure,phase drift also present in a reference clock
+64,64.child,2,2002-03-05T00:00:00+00:00,investigator,asked,64.surprise,Can phase drift predict loss of synchronization?
+64,64.missA,6,2006-03-04T00:00:00+00:00,solver-A,failed,64.child,no replicated effect
+65,65.obs,0,2000-03-06T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 65
+65,65.A,0,2000-03-06T00:00:00+00:00,author-A,asked,65.obs,Does pre-acceptance vibration predict later wear?
+65,65.T,1,2001-03-06T00:00:00+00:00,translator,reformulation,65.A,Compare spectral onset and service records
+65,65.I,1,2001-03-06T00:00:00+00:00,sponsor,opened,65.T,one funded bench test
+65,65.failure,1,2001-03-06T00:00:00+00:00,investigator,failed,65.I,wear record inconclusive
+65,65.B,1,2001-03-06T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+65,65.surprise,2,2002-03-06T00:00:00+00:00,investigator,observation,65.failure,phase drift also present in a reference clock
+65,65.child,2,2002-03-06T00:00:00+00:00,investigator,asked,65.surprise,Can phase drift predict loss of synchronization?
+65,65.IB,2,2002-03-06T00:00:00+00:00,other team,opened,65.B,independent synchronization test
+65,65.proofA,3,2003-03-06T00:00:00+00:00,solver-A,resolved,65.child,clock drift test reproduced
+65,65.proofB,4,2004-03-05T00:00:00+00:00,solver-B,resolved,65.IB,independent test result
+65,65.use,4,2004-03-05T00:00:00+00:00,beneficiary,discovery,65.proofA,unrelated relay scheduling fault resolved
+66,66.obs,0,2000-03-07T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 66
+66,66.A,0,2000-03-07T00:00:00+00:00,author-A,asked,66.obs,Does pre-acceptance vibration predict later wear?
+66,66.T,1,2001-03-07T00:00:00+00:00,translator,reformulation,66.A,Compare spectral onset and service records
+66,66.I,1,2001-03-07T00:00:00+00:00,sponsor,opened,66.T,one funded bench test
+66,66.failure,1,2001-03-07T00:00:00+00:00,investigator,failed,66.I,wear record inconclusive
+66,66.B,1,2001-03-07T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+66,66.surprise,2,2002-03-07T00:00:00+00:00,investigator,observation,66.failure,phase drift also present in a reference clock
+66,66.child,2,2002-03-07T00:00:00+00:00,investigator,asked,66.surprise,Can phase drift predict loss of synchronization?
+66,66.IB,2,2002-03-07T00:00:00+00:00,other team,opened,66.B,independent synchronization test
+66,66.proofB,5,2005-03-06T00:00:00+00:00,solver-B,resolved,66.IB,independent test result
+66,66.proofA,6,2006-03-06T00:00:00+00:00,solver-A,resolved,66.child,clock drift test reproduced
+66,66.use,6,2006-03-06T00:00:00+00:00,beneficiary,discovery,66.proofB,unrelated relay scheduling fault resolved
+67,67.obs,0,2000-03-08T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 67
+67,67.A,0,2000-03-08T00:00:00+00:00,author-A,asked,67.obs,Does pre-acceptance vibration predict later wear?
+67,67.T,1,2001-03-08T00:00:00+00:00,translator,reformulation,67.A,Compare spectral onset and service records
+67,67.I,1,2001-03-08T00:00:00+00:00,sponsor,opened,67.T,one funded bench test
+67,67.failure,1,2001-03-08T00:00:00+00:00,investigator,failed,67.I,wear record inconclusive
+67,67.surprise,2,2002-03-08T00:00:00+00:00,investigator,observation,67.failure,phase drift also present in a reference clock
+67,67.child,2,2002-03-08T00:00:00+00:00,investigator,asked,67.surprise,Can phase drift predict loss of synchronization?
+67,67.missA,6,2006-03-07T00:00:00+00:00,solver-A,failed,67.child,no replicated effect
+68,68.obs,0,2000-03-09T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 68
+68,68.A,0,2000-03-09T00:00:00+00:00,author-A,asked,68.obs,Does pre-acceptance vibration predict later wear?
+68,68.T,1,2001-03-09T00:00:00+00:00,translator,reformulation,68.A,Compare spectral onset and service records
+68,68.I,1,2001-03-09T00:00:00+00:00,sponsor,opened,68.T,one funded bench test
+68,68.failure,1,2001-03-09T00:00:00+00:00,investigator,failed,68.I,wear record inconclusive
+68,68.surprise,2,2002-03-09T00:00:00+00:00,investigator,observation,68.failure,phase drift also present in a reference clock
+68,68.child,2,2002-03-09T00:00:00+00:00,investigator,asked,68.surprise,Can phase drift predict loss of synchronization?
+68,68.proofA,3,2003-03-09T00:00:00+00:00,solver-A,resolved,68.child,clock drift test reproduced
+68,68.use,4,2004-03-08T00:00:00+00:00,beneficiary,discovery,68.proofA,unrelated relay scheduling fault resolved
+69,69.obs,0,2000-03-10T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 69
+69,69.A,0,2000-03-10T00:00:00+00:00,author-A,asked,69.obs,Does pre-acceptance vibration predict later wear?
+69,69.T,1,2001-03-10T00:00:00+00:00,translator,reformulation,69.A,Compare spectral onset and service records
+69,69.I,1,2001-03-10T00:00:00+00:00,sponsor,opened,69.T,one funded bench test
+69,69.failure,1,2001-03-10T00:00:00+00:00,investigator,failed,69.I,wear record inconclusive
+69,69.surprise,2,2002-03-10T00:00:00+00:00,investigator,observation,69.failure,phase drift also present in a reference clock
+69,69.child,2,2002-03-10T00:00:00+00:00,investigator,asked,69.surprise,Can phase drift predict loss of synchronization?
+69,69.missA,6,2006-03-09T00:00:00+00:00,solver-A,failed,69.child,no replicated effect
+70,70.obs,0,2000-03-11T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 70
+70,70.A,0,2000-03-11T00:00:00+00:00,author-A,asked,70.obs,Does pre-acceptance vibration predict later wear?
+70,70.T,1,2001-03-11T00:00:00+00:00,translator,reformulation,70.A,Compare spectral onset and service records
+70,70.I,1,2001-03-11T00:00:00+00:00,sponsor,opened,70.T,one funded bench test
+70,70.failure,1,2001-03-11T00:00:00+00:00,investigator,failed,70.I,wear record inconclusive
+70,70.B,1,2001-03-11T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+70,70.surprise,2,2002-03-11T00:00:00+00:00,investigator,observation,70.failure,phase drift also present in a reference clock
+70,70.child,2,2002-03-11T00:00:00+00:00,investigator,asked,70.surprise,Can phase drift predict loss of synchronization?
+70,70.IB,2,2002-03-11T00:00:00+00:00,other team,opened,70.B,independent synchronization test
+70,70.missB,3,2003-03-11T00:00:00+00:00,solver-B,failed,70.IB,independent test result
+70,70.proofA,4,2004-03-10T00:00:00+00:00,solver-A,resolved,70.child,clock drift test reproduced
+70,70.use,5,2005-03-10T00:00:00+00:00,beneficiary,discovery,70.proofA,unrelated relay scheduling fault resolved
+71,71.obs,0,2000-03-12T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 71
+71,71.A,0,2000-03-12T00:00:00+00:00,author-A,asked,71.obs,Does pre-acceptance vibration predict later wear?
+71,71.T,1,2001-03-12T00:00:00+00:00,translator,reformulation,71.A,Compare spectral onset and service records
+71,71.I,1,2001-03-12T00:00:00+00:00,sponsor,opened,71.T,one funded bench test
+71,71.failure,1,2001-03-12T00:00:00+00:00,investigator,failed,71.I,wear record inconclusive
+71,71.surprise,2,2002-03-12T00:00:00+00:00,investigator,observation,71.failure,phase drift also present in a reference clock
+71,71.child,2,2002-03-12T00:00:00+00:00,investigator,asked,71.surprise,Can phase drift predict loss of synchronization?
+71,71.proofA,4,2004-03-11T00:00:00+00:00,solver-A,resolved,71.child,clock drift test reproduced
+71,71.use,5,2005-03-11T00:00:00+00:00,beneficiary,discovery,71.proofA,unrelated relay scheduling fault resolved
+72,72.obs,0,2000-03-13T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 72
+72,72.A,0,2000-03-13T00:00:00+00:00,author-A,asked,72.obs,Does pre-acceptance vibration predict later wear?
+72,72.T,1,2001-03-13T00:00:00+00:00,translator,reformulation,72.A,Compare spectral onset and service records
+72,72.I,1,2001-03-13T00:00:00+00:00,sponsor,opened,72.T,one funded bench test
+72,72.failure,1,2001-03-13T00:00:00+00:00,investigator,failed,72.I,wear record inconclusive
+72,72.B,1,2001-03-13T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+72,72.surprise,2,2002-03-13T00:00:00+00:00,investigator,observation,72.failure,phase drift also present in a reference clock
+72,72.child,2,2002-03-13T00:00:00+00:00,investigator,asked,72.surprise,Can phase drift predict loss of synchronization?
+72,72.IB,2,2002-03-13T00:00:00+00:00,other team,opened,72.B,independent synchronization test
+72,72.proofA,5,2005-03-12T00:00:00+00:00,solver-A,resolved,72.child,clock drift test reproduced
+72,72.proofB,5,2005-03-12T00:00:00+00:00,solver-B,resolved,72.IB,independent test result
+72,72.use,6,2006-03-12T00:00:00+00:00,beneficiary,discovery,72.proofA,unrelated relay scheduling fault resolved
+73,73.obs,0,2000-03-14T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 73
+73,73.A,0,2000-03-14T00:00:00+00:00,author-A,asked,73.obs,Does pre-acceptance vibration predict later wear?
+73,73.T,1,2001-03-14T00:00:00+00:00,translator,reformulation,73.A,Compare spectral onset and service records
+73,73.I,1,2001-03-14T00:00:00+00:00,sponsor,opened,73.T,one funded bench test
+73,73.failure,1,2001-03-14T00:00:00+00:00,investigator,failed,73.I,wear record inconclusive
+73,73.B,1,2001-03-14T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+73,73.surprise,2,2002-03-14T00:00:00+00:00,investigator,observation,73.failure,phase drift also present in a reference clock
+73,73.child,2,2002-03-14T00:00:00+00:00,investigator,asked,73.surprise,Can phase drift predict loss of synchronization?
+73,73.IB,2,2002-03-14T00:00:00+00:00,other team,opened,73.B,independent synchronization test
+73,73.proofB,3,2003-03-14T00:00:00+00:00,solver-B,resolved,73.IB,independent test result
+73,73.proofA,4,2004-03-13T00:00:00+00:00,solver-A,resolved,73.child,clock drift test reproduced
+73,73.use,4,2004-03-13T00:00:00+00:00,beneficiary,discovery,73.proofB,unrelated relay scheduling fault resolved
+74,74.obs,0,2000-03-15T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 74
+74,74.A,0,2000-03-15T00:00:00+00:00,author-A,asked,74.obs,Does pre-acceptance vibration predict later wear?
+74,74.T,1,2001-03-15T00:00:00+00:00,translator,reformulation,74.A,Compare spectral onset and service records
+74,74.I,1,2001-03-15T00:00:00+00:00,sponsor,opened,74.T,one funded bench test
+74,74.failure,1,2001-03-15T00:00:00+00:00,investigator,failed,74.I,wear record inconclusive
+74,74.B,1,2001-03-15T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+74,74.surprise,2,2002-03-15T00:00:00+00:00,investigator,observation,74.failure,phase drift also present in a reference clock
+74,74.child,2,2002-03-15T00:00:00+00:00,investigator,asked,74.surprise,Can phase drift predict loss of synchronization?
+74,74.IB,2,2002-03-15T00:00:00+00:00,other team,opened,74.B,independent synchronization test
+74,74.proofA,4,2004-03-14T00:00:00+00:00,solver-A,resolved,74.child,clock drift test reproduced
+74,74.missB,4,2004-03-14T00:00:00+00:00,solver-B,failed,74.IB,independent test result
+74,74.use,5,2005-03-14T00:00:00+00:00,beneficiary,discovery,74.proofA,unrelated relay scheduling fault resolved
+75,75.obs,0,2000-03-16T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 75
+75,75.A,0,2000-03-16T00:00:00+00:00,author-A,asked,75.obs,Does pre-acceptance vibration predict later wear?
+75,75.T,1,2001-03-16T00:00:00+00:00,translator,reformulation,75.A,Compare spectral onset and service records
+75,75.I,1,2001-03-16T00:00:00+00:00,sponsor,opened,75.T,one funded bench test
+75,75.failure,1,2001-03-16T00:00:00+00:00,investigator,failed,75.I,wear record inconclusive
+75,75.surprise,2,2002-03-16T00:00:00+00:00,investigator,observation,75.failure,phase drift also present in a reference clock
+75,75.child,2,2002-03-16T00:00:00+00:00,investigator,asked,75.surprise,Can phase drift predict loss of synchronization?
+75,75.proofA,6,2006-03-15T00:00:00+00:00,solver-A,resolved,75.child,clock drift test reproduced
+75,75.use,7,2007-03-15T00:00:00+00:00,beneficiary,discovery,75.proofA,unrelated relay scheduling fault resolved
+76,76.obs,0,2000-03-17T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 76
+76,76.A,0,2000-03-17T00:00:00+00:00,author-A,asked,76.obs,Does pre-acceptance vibration predict later wear?
+76,76.T,1,2001-03-17T00:00:00+00:00,translator,reformulation,76.A,Compare spectral onset and service records
+76,76.I,1,2001-03-17T00:00:00+00:00,sponsor,opened,76.T,one funded bench test
+76,76.failure,1,2001-03-17T00:00:00+00:00,investigator,failed,76.I,wear record inconclusive
+76,76.surprise,2,2002-03-17T00:00:00+00:00,investigator,observation,76.failure,phase drift also present in a reference clock
+76,76.child,2,2002-03-17T00:00:00+00:00,investigator,asked,76.surprise,Can phase drift predict loss of synchronization?
+76,76.proofA,4,2004-03-16T00:00:00+00:00,solver-A,resolved,76.child,clock drift test reproduced
+76,76.use,5,2005-03-16T00:00:00+00:00,beneficiary,discovery,76.proofA,unrelated relay scheduling fault resolved
+77,77.obs,0,2000-03-18T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 77
+77,77.A,0,2000-03-18T00:00:00+00:00,author-A,asked,77.obs,Does pre-acceptance vibration predict later wear?
+77,77.T,1,2001-03-18T00:00:00+00:00,translator,reformulation,77.A,Compare spectral onset and service records
+77,77.I,1,2001-03-18T00:00:00+00:00,sponsor,opened,77.T,one funded bench test
+77,77.failure,1,2001-03-18T00:00:00+00:00,investigator,failed,77.I,wear record inconclusive
+77,77.surprise,2,2002-03-18T00:00:00+00:00,investigator,observation,77.failure,phase drift also present in a reference clock
+77,77.child,2,2002-03-18T00:00:00+00:00,investigator,asked,77.surprise,Can phase drift predict loss of synchronization?
+77,77.missA,6,2006-03-17T00:00:00+00:00,solver-A,failed,77.child,no replicated effect
+78,78.obs,0,2000-03-19T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 78
+78,78.A,0,2000-03-19T00:00:00+00:00,author-A,asked,78.obs,Does pre-acceptance vibration predict later wear?
+78,78.T,1,2001-03-19T00:00:00+00:00,translator,reformulation,78.A,Compare spectral onset and service records
+78,78.I,1,2001-03-19T00:00:00+00:00,sponsor,opened,78.T,one funded bench test
+78,78.failure,1,2001-03-19T00:00:00+00:00,investigator,failed,78.I,wear record inconclusive
+78,78.B,1,2001-03-19T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+78,78.surprise,2,2002-03-19T00:00:00+00:00,investigator,observation,78.failure,phase drift also present in a reference clock
+78,78.child,2,2002-03-19T00:00:00+00:00,investigator,asked,78.surprise,Can phase drift predict loss of synchronization?
+78,78.IB,2,2002-03-19T00:00:00+00:00,other team,opened,78.B,independent synchronization test
+78,78.proofA,3,2003-03-19T00:00:00+00:00,solver-A,resolved,78.child,clock drift test reproduced
+78,78.proofB,4,2004-03-18T00:00:00+00:00,solver-B,resolved,78.IB,independent test result
+78,78.use,4,2004-03-18T00:00:00+00:00,beneficiary,discovery,78.proofA,unrelated relay scheduling fault resolved
+79,79.obs,0,2000-03-20T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 79
+79,79.A,0,2000-03-20T00:00:00+00:00,author-A,asked,79.obs,Does pre-acceptance vibration predict later wear?
+79,79.T,1,2001-03-20T00:00:00+00:00,translator,reformulation,79.A,Compare spectral onset and service records
+79,79.I,1,2001-03-20T00:00:00+00:00,sponsor,opened,79.T,one funded bench test
+79,79.failure,1,2001-03-20T00:00:00+00:00,investigator,failed,79.I,wear record inconclusive
+79,79.B,1,2001-03-20T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+79,79.surprise,2,2002-03-20T00:00:00+00:00,investigator,observation,79.failure,phase drift also present in a reference clock
+79,79.child,2,2002-03-20T00:00:00+00:00,investigator,asked,79.surprise,Can phase drift predict loss of synchronization?
+79,79.IB,2,2002-03-20T00:00:00+00:00,other team,opened,79.B,independent synchronization test
+79,79.proofA,3,2003-03-20T00:00:00+00:00,solver-A,resolved,79.child,clock drift test reproduced
+79,79.use,4,2004-03-19T00:00:00+00:00,beneficiary,discovery,79.proofA,unrelated relay scheduling fault resolved
+79,79.proofB,6,2006-03-19T00:00:00+00:00,solver-B,resolved,79.IB,independent test result
+80,80.obs,0,2000-03-21T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 80
+80,80.A,0,2000-03-21T00:00:00+00:00,author-A,asked,80.obs,Does pre-acceptance vibration predict later wear?
+80,80.T,1,2001-03-21T00:00:00+00:00,translator,reformulation,80.A,Compare spectral onset and service records
+80,80.I,1,2001-03-21T00:00:00+00:00,sponsor,opened,80.T,one funded bench test
+80,80.failure,1,2001-03-21T00:00:00+00:00,investigator,failed,80.I,wear record inconclusive
+80,80.B,1,2001-03-21T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+80,80.surprise,2,2002-03-21T00:00:00+00:00,investigator,observation,80.failure,phase drift also present in a reference clock
+80,80.child,2,2002-03-21T00:00:00+00:00,investigator,asked,80.surprise,Can phase drift predict loss of synchronization?
+80,80.IB,2,2002-03-21T00:00:00+00:00,other team,opened,80.B,independent synchronization test
+80,80.missB,5,2005-03-20T00:00:00+00:00,solver-B,failed,80.IB,independent test result
+80,80.missA,6,2006-03-20T00:00:00+00:00,solver-A,failed,80.child,no replicated effect
+81,81.obs,0,2000-03-22T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 81
+81,81.A,0,2000-03-22T00:00:00+00:00,author-A,asked,81.obs,Does pre-acceptance vibration predict later wear?
+81,81.T,1,2001-03-22T00:00:00+00:00,translator,reformulation,81.A,Compare spectral onset and service records
+81,81.I,1,2001-03-22T00:00:00+00:00,sponsor,opened,81.T,one funded bench test
+81,81.failure,1,2001-03-22T00:00:00+00:00,investigator,failed,81.I,wear record inconclusive
+81,81.B,1,2001-03-22T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+81,81.surprise,2,2002-03-22T00:00:00+00:00,investigator,observation,81.failure,phase drift also present in a reference clock
+81,81.child,2,2002-03-22T00:00:00+00:00,investigator,asked,81.surprise,Can phase drift predict loss of synchronization?
+81,81.IB,2,2002-03-22T00:00:00+00:00,other team,opened,81.B,independent synchronization test
+81,81.proofB,3,2003-03-22T00:00:00+00:00,solver-B,resolved,81.IB,independent test result
+81,81.proofA,4,2004-03-21T00:00:00+00:00,solver-A,resolved,81.child,clock drift test reproduced
+81,81.use,4,2004-03-21T00:00:00+00:00,beneficiary,discovery,81.proofB,unrelated relay scheduling fault resolved
+82,82.obs,0,2000-03-23T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 82
+82,82.A,0,2000-03-23T00:00:00+00:00,author-A,asked,82.obs,Does pre-acceptance vibration predict later wear?
+82,82.T,1,2001-03-23T00:00:00+00:00,translator,reformulation,82.A,Compare spectral onset and service records
+82,82.I,1,2001-03-23T00:00:00+00:00,sponsor,opened,82.T,one funded bench test
+82,82.failure,1,2001-03-23T00:00:00+00:00,investigator,failed,82.I,wear record inconclusive
+82,82.B,1,2001-03-23T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+82,82.surprise,2,2002-03-23T00:00:00+00:00,investigator,observation,82.failure,phase drift also present in a reference clock
+82,82.child,2,2002-03-23T00:00:00+00:00,investigator,asked,82.surprise,Can phase drift predict loss of synchronization?
+82,82.IB,2,2002-03-23T00:00:00+00:00,other team,opened,82.B,independent synchronization test
+82,82.proofB,3,2003-03-23T00:00:00+00:00,solver-B,resolved,82.IB,independent test result
+82,82.use,4,2004-03-22T00:00:00+00:00,beneficiary,discovery,82.proofB,unrelated relay scheduling fault resolved
+82,82.proofA,6,2006-03-22T00:00:00+00:00,solver-A,resolved,82.child,clock drift test reproduced
+83,83.obs,0,2000-03-24T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 83
+83,83.A,0,2000-03-24T00:00:00+00:00,author-A,asked,83.obs,Does pre-acceptance vibration predict later wear?
+83,83.T,1,2001-03-24T00:00:00+00:00,translator,reformulation,83.A,Compare spectral onset and service records
+83,83.I,1,2001-03-24T00:00:00+00:00,sponsor,opened,83.T,one funded bench test
+83,83.failure,1,2001-03-24T00:00:00+00:00,investigator,failed,83.I,wear record inconclusive
+83,83.B,1,2001-03-24T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+83,83.surprise,2,2002-03-24T00:00:00+00:00,investigator,observation,83.failure,phase drift also present in a reference clock
+83,83.child,2,2002-03-24T00:00:00+00:00,investigator,asked,83.surprise,Can phase drift predict loss of synchronization?
+83,83.IB,2,2002-03-24T00:00:00+00:00,other team,opened,83.B,independent synchronization test
+83,83.proofA,3,2003-03-24T00:00:00+00:00,solver-A,resolved,83.child,clock drift test reproduced
+83,83.use,4,2004-03-23T00:00:00+00:00,beneficiary,discovery,83.proofA,unrelated relay scheduling fault resolved
+83,83.proofB,5,2005-03-23T00:00:00+00:00,solver-B,resolved,83.IB,independent test result
+84,84.obs,0,2000-03-25T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 84
+84,84.A,0,2000-03-25T00:00:00+00:00,author-A,asked,84.obs,Does pre-acceptance vibration predict later wear?
+84,84.T,1,2001-03-25T00:00:00+00:00,translator,reformulation,84.A,Compare spectral onset and service records
+84,84.I,1,2001-03-25T00:00:00+00:00,sponsor,opened,84.T,one funded bench test
+84,84.failure,1,2001-03-25T00:00:00+00:00,investigator,failed,84.I,wear record inconclusive
+84,84.B,1,2001-03-25T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+84,84.surprise,2,2002-03-25T00:00:00+00:00,investigator,observation,84.failure,phase drift also present in a reference clock
+84,84.child,2,2002-03-25T00:00:00+00:00,investigator,asked,84.surprise,Can phase drift predict loss of synchronization?
+84,84.IB,2,2002-03-25T00:00:00+00:00,other team,opened,84.B,independent synchronization test
+84,84.proofA,3,2003-03-25T00:00:00+00:00,solver-A,resolved,84.child,clock drift test reproduced
+84,84.proofB,3,2003-03-25T00:00:00+00:00,solver-B,resolved,84.IB,independent test result
+84,84.use,4,2004-03-24T00:00:00+00:00,beneficiary,discovery,84.proofA,unrelated relay scheduling fault resolved
+85,85.obs,0,2000-03-26T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 85
+85,85.A,0,2000-03-26T00:00:00+00:00,author-A,asked,85.obs,Does pre-acceptance vibration predict later wear?
+85,85.T,1,2001-03-26T00:00:00+00:00,translator,reformulation,85.A,Compare spectral onset and service records
+85,85.I,1,2001-03-26T00:00:00+00:00,sponsor,opened,85.T,one funded bench test
+85,85.failure,1,2001-03-26T00:00:00+00:00,investigator,failed,85.I,wear record inconclusive
+85,85.surprise,2,2002-03-26T00:00:00+00:00,investigator,observation,85.failure,phase drift also present in a reference clock
+85,85.child,2,2002-03-26T00:00:00+00:00,investigator,asked,85.surprise,Can phase drift predict loss of synchronization?
+85,85.missA,6,2006-03-25T00:00:00+00:00,solver-A,failed,85.child,no replicated effect
+86,86.obs,0,2000-03-27T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 86
+86,86.A,0,2000-03-27T00:00:00+00:00,author-A,asked,86.obs,Does pre-acceptance vibration predict later wear?
+86,86.T,1,2001-03-27T00:00:00+00:00,translator,reformulation,86.A,Compare spectral onset and service records
+86,86.I,1,2001-03-27T00:00:00+00:00,sponsor,opened,86.T,one funded bench test
+86,86.failure,1,2001-03-27T00:00:00+00:00,investigator,failed,86.I,wear record inconclusive
+86,86.B,1,2001-03-27T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+86,86.surprise,2,2002-03-27T00:00:00+00:00,investigator,observation,86.failure,phase drift also present in a reference clock
+86,86.child,2,2002-03-27T00:00:00+00:00,investigator,asked,86.surprise,Can phase drift predict loss of synchronization?
+86,86.IB,2,2002-03-27T00:00:00+00:00,other team,opened,86.B,independent synchronization test
+86,86.proofA,6,2006-03-26T00:00:00+00:00,solver-A,resolved,86.child,clock drift test reproduced
+86,86.proofB,6,2006-03-26T00:00:00+00:00,solver-B,resolved,86.IB,independent test result
+86,86.use,7,2007-03-26T00:00:00+00:00,beneficiary,discovery,86.proofA,unrelated relay scheduling fault resolved
+87,87.obs,0,2000-03-28T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 87
+87,87.A,0,2000-03-28T00:00:00+00:00,author-A,asked,87.obs,Does pre-acceptance vibration predict later wear?
+87,87.T,1,2001-03-28T00:00:00+00:00,translator,reformulation,87.A,Compare spectral onset and service records
+87,87.I,1,2001-03-28T00:00:00+00:00,sponsor,opened,87.T,one funded bench test
+87,87.failure,1,2001-03-28T00:00:00+00:00,investigator,failed,87.I,wear record inconclusive
+87,87.surprise,2,2002-03-28T00:00:00+00:00,investigator,observation,87.failure,phase drift also present in a reference clock
+87,87.child,2,2002-03-28T00:00:00+00:00,investigator,asked,87.surprise,Can phase drift predict loss of synchronization?
+87,87.missA,6,2006-03-27T00:00:00+00:00,solver-A,failed,87.child,no replicated effect
+88,88.obs,0,2000-03-29T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 88
+88,88.A,0,2000-03-29T00:00:00+00:00,author-A,asked,88.obs,Does pre-acceptance vibration predict later wear?
+88,88.T,1,2001-03-29T00:00:00+00:00,translator,reformulation,88.A,Compare spectral onset and service records
+88,88.I,1,2001-03-29T00:00:00+00:00,sponsor,opened,88.T,one funded bench test
+88,88.failure,1,2001-03-29T00:00:00+00:00,investigator,failed,88.I,wear record inconclusive
+88,88.B,1,2001-03-29T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+88,88.surprise,2,2002-03-29T00:00:00+00:00,investigator,observation,88.failure,phase drift also present in a reference clock
+88,88.child,2,2002-03-29T00:00:00+00:00,investigator,asked,88.surprise,Can phase drift predict loss of synchronization?
+88,88.IB,2,2002-03-29T00:00:00+00:00,other team,opened,88.B,independent synchronization test
+88,88.proofB,3,2003-03-29T00:00:00+00:00,solver-B,resolved,88.IB,independent test result
+88,88.use,4,2004-03-28T00:00:00+00:00,beneficiary,discovery,88.proofB,unrelated relay scheduling fault resolved
+88,88.missA,6,2006-03-28T00:00:00+00:00,solver-A,failed,88.child,no replicated effect
+89,89.obs,0,2000-03-30T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 89
+89,89.A,0,2000-03-30T00:00:00+00:00,author-A,asked,89.obs,Does pre-acceptance vibration predict later wear?
+89,89.T,1,2001-03-30T00:00:00+00:00,translator,reformulation,89.A,Compare spectral onset and service records
+89,89.I,1,2001-03-30T00:00:00+00:00,sponsor,opened,89.T,one funded bench test
+89,89.failure,1,2001-03-30T00:00:00+00:00,investigator,failed,89.I,wear record inconclusive
+89,89.surprise,2,2002-03-30T00:00:00+00:00,investigator,observation,89.failure,phase drift also present in a reference clock
+89,89.child,2,2002-03-30T00:00:00+00:00,investigator,asked,89.surprise,Can phase drift predict loss of synchronization?
+89,89.proofA,6,2006-03-29T00:00:00+00:00,solver-A,resolved,89.child,clock drift test reproduced
+89,89.use,7,2007-03-29T00:00:00+00:00,beneficiary,discovery,89.proofA,unrelated relay scheduling fault resolved
+90,90.obs,0,2000-03-31T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 90
+90,90.A,0,2000-03-31T00:00:00+00:00,author-A,asked,90.obs,Does pre-acceptance vibration predict later wear?
+90,90.T,1,2001-03-31T00:00:00+00:00,translator,reformulation,90.A,Compare spectral onset and service records
+90,90.I,1,2001-03-31T00:00:00+00:00,sponsor,opened,90.T,one funded bench test
+90,90.failure,1,2001-03-31T00:00:00+00:00,investigator,failed,90.I,wear record inconclusive
+90,90.B,1,2001-03-31T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+90,90.surprise,2,2002-03-31T00:00:00+00:00,investigator,observation,90.failure,phase drift also present in a reference clock
+90,90.child,2,2002-03-31T00:00:00+00:00,investigator,asked,90.surprise,Can phase drift predict loss of synchronization?
+90,90.IB,2,2002-03-31T00:00:00+00:00,other team,opened,90.B,independent synchronization test
+90,90.proofB,3,2003-03-31T00:00:00+00:00,solver-B,resolved,90.IB,independent test result
+90,90.proofA,4,2004-03-30T00:00:00+00:00,solver-A,resolved,90.child,clock drift test reproduced
+90,90.use,4,2004-03-30T00:00:00+00:00,beneficiary,discovery,90.proofB,unrelated relay scheduling fault resolved
+91,91.obs,0,2000-04-01T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 91
+91,91.A,0,2000-04-01T00:00:00+00:00,author-A,asked,91.obs,Does pre-acceptance vibration predict later wear?
+91,91.T,1,2001-04-01T00:00:00+00:00,translator,reformulation,91.A,Compare spectral onset and service records
+91,91.I,1,2001-04-01T00:00:00+00:00,sponsor,opened,91.T,one funded bench test
+91,91.failure,1,2001-04-01T00:00:00+00:00,investigator,failed,91.I,wear record inconclusive
+91,91.B,1,2001-04-01T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+91,91.surprise,2,2002-04-01T00:00:00+00:00,investigator,observation,91.failure,phase drift also present in a reference clock
+91,91.child,2,2002-04-01T00:00:00+00:00,investigator,asked,91.surprise,Can phase drift predict loss of synchronization?
+91,91.IB,2,2002-04-01T00:00:00+00:00,other team,opened,91.B,independent synchronization test
+91,91.proofA,4,2004-03-31T00:00:00+00:00,solver-A,resolved,91.child,clock drift test reproduced
+91,91.proofB,4,2004-03-31T00:00:00+00:00,solver-B,resolved,91.IB,independent test result
+91,91.use,5,2005-03-31T00:00:00+00:00,beneficiary,discovery,91.proofA,unrelated relay scheduling fault resolved
+92,92.obs,0,2000-04-02T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 92
+92,92.A,0,2000-04-02T00:00:00+00:00,author-A,asked,92.obs,Does pre-acceptance vibration predict later wear?
+92,92.T,1,2001-04-02T00:00:00+00:00,translator,reformulation,92.A,Compare spectral onset and service records
+92,92.I,1,2001-04-02T00:00:00+00:00,sponsor,opened,92.T,one funded bench test
+92,92.failure,1,2001-04-02T00:00:00+00:00,investigator,failed,92.I,wear record inconclusive
+92,92.B,1,2001-04-02T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+92,92.surprise,2,2002-04-02T00:00:00+00:00,investigator,observation,92.failure,phase drift also present in a reference clock
+92,92.child,2,2002-04-02T00:00:00+00:00,investigator,asked,92.surprise,Can phase drift predict loss of synchronization?
+92,92.IB,2,2002-04-02T00:00:00+00:00,other team,opened,92.B,independent synchronization test
+92,92.proofA,3,2003-04-02T00:00:00+00:00,solver-A,resolved,92.child,clock drift test reproduced
+92,92.proofB,4,2004-04-01T00:00:00+00:00,solver-B,resolved,92.IB,independent test result
+92,92.use,4,2004-04-01T00:00:00+00:00,beneficiary,discovery,92.proofA,unrelated relay scheduling fault resolved
+93,93.obs,0,2000-04-03T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 93
+93,93.A,0,2000-04-03T00:00:00+00:00,author-A,asked,93.obs,Does pre-acceptance vibration predict later wear?
+93,93.T,1,2001-04-03T00:00:00+00:00,translator,reformulation,93.A,Compare spectral onset and service records
+93,93.I,1,2001-04-03T00:00:00+00:00,sponsor,opened,93.T,one funded bench test
+93,93.failure,1,2001-04-03T00:00:00+00:00,investigator,failed,93.I,wear record inconclusive
+93,93.B,1,2001-04-03T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+93,93.surprise,2,2002-04-03T00:00:00+00:00,investigator,observation,93.failure,phase drift also present in a reference clock
+93,93.child,2,2002-04-03T00:00:00+00:00,investigator,asked,93.surprise,Can phase drift predict loss of synchronization?
+93,93.IB,2,2002-04-03T00:00:00+00:00,other team,opened,93.B,independent synchronization test
+93,93.proofA,4,2004-04-02T00:00:00+00:00,solver-A,resolved,93.child,clock drift test reproduced
+93,93.use,5,2005-04-02T00:00:00+00:00,beneficiary,discovery,93.proofA,unrelated relay scheduling fault resolved
+93,93.proofB,6,2006-04-02T00:00:00+00:00,solver-B,resolved,93.IB,independent test result
+94,94.obs,0,2000-04-04T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 94
+94,94.A,0,2000-04-04T00:00:00+00:00,author-A,asked,94.obs,Does pre-acceptance vibration predict later wear?
+94,94.T,1,2001-04-04T00:00:00+00:00,translator,reformulation,94.A,Compare spectral onset and service records
+94,94.I,1,2001-04-04T00:00:00+00:00,sponsor,opened,94.T,one funded bench test
+94,94.failure,1,2001-04-04T00:00:00+00:00,investigator,failed,94.I,wear record inconclusive
+94,94.B,1,2001-04-04T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+94,94.surprise,2,2002-04-04T00:00:00+00:00,investigator,observation,94.failure,phase drift also present in a reference clock
+94,94.child,2,2002-04-04T00:00:00+00:00,investigator,asked,94.surprise,Can phase drift predict loss of synchronization?
+94,94.IB,2,2002-04-04T00:00:00+00:00,other team,opened,94.B,independent synchronization test
+94,94.proofB,4,2004-04-03T00:00:00+00:00,solver-B,resolved,94.IB,independent test result
+94,94.use,5,2005-04-03T00:00:00+00:00,beneficiary,discovery,94.proofB,unrelated relay scheduling fault resolved
+94,94.proofA,6,2006-04-03T00:00:00+00:00,solver-A,resolved,94.child,clock drift test reproduced
+95,95.obs,0,2000-04-05T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 95
+95,95.A,0,2000-04-05T00:00:00+00:00,author-A,asked,95.obs,Does pre-acceptance vibration predict later wear?
+95,95.T,1,2001-04-05T00:00:00+00:00,translator,reformulation,95.A,Compare spectral onset and service records
+95,95.I,1,2001-04-05T00:00:00+00:00,sponsor,opened,95.T,one funded bench test
+95,95.failure,1,2001-04-05T00:00:00+00:00,investigator,failed,95.I,wear record inconclusive
+95,95.B,1,2001-04-05T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+95,95.surprise,2,2002-04-05T00:00:00+00:00,investigator,observation,95.failure,phase drift also present in a reference clock
+95,95.child,2,2002-04-05T00:00:00+00:00,investigator,asked,95.surprise,Can phase drift predict loss of synchronization?
+95,95.IB,2,2002-04-05T00:00:00+00:00,other team,opened,95.B,independent synchronization test
+95,95.missA,6,2006-04-04T00:00:00+00:00,solver-A,failed,95.child,no replicated effect
+95,95.missB,6,2006-04-04T00:00:00+00:00,solver-B,failed,95.IB,independent test result
+96,96.obs,0,2000-04-06T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 96
+96,96.A,0,2000-04-06T00:00:00+00:00,author-A,asked,96.obs,Does pre-acceptance vibration predict later wear?
+96,96.T,1,2001-04-06T00:00:00+00:00,translator,reformulation,96.A,Compare spectral onset and service records
+96,96.I,1,2001-04-06T00:00:00+00:00,sponsor,opened,96.T,one funded bench test
+96,96.failure,1,2001-04-06T00:00:00+00:00,investigator,failed,96.I,wear record inconclusive
+96,96.surprise,2,2002-04-06T00:00:00+00:00,investigator,observation,96.failure,phase drift also present in a reference clock
+96,96.child,2,2002-04-06T00:00:00+00:00,investigator,asked,96.surprise,Can phase drift predict loss of synchronization?
+96,96.proofA,6,2006-04-05T00:00:00+00:00,solver-A,resolved,96.child,clock drift test reproduced
+96,96.use,7,2007-04-05T00:00:00+00:00,beneficiary,discovery,96.proofA,unrelated relay scheduling fault resolved
+97,97.obs,0,2000-04-07T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 97
+97,97.A,0,2000-04-07T00:00:00+00:00,author-A,asked,97.obs,Does pre-acceptance vibration predict later wear?
+97,97.T,1,2001-04-07T00:00:00+00:00,translator,reformulation,97.A,Compare spectral onset and service records
+97,97.I,1,2001-04-07T00:00:00+00:00,sponsor,opened,97.T,one funded bench test
+97,97.failure,1,2001-04-07T00:00:00+00:00,investigator,failed,97.I,wear record inconclusive
+97,97.B,1,2001-04-07T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+97,97.surprise,2,2002-04-07T00:00:00+00:00,investigator,observation,97.failure,phase drift also present in a reference clock
+97,97.child,2,2002-04-07T00:00:00+00:00,investigator,asked,97.surprise,Can phase drift predict loss of synchronization?
+97,97.IB,2,2002-04-07T00:00:00+00:00,other team,opened,97.B,independent synchronization test
+97,97.missB,3,2003-04-07T00:00:00+00:00,solver-B,failed,97.IB,independent test result
+97,97.missA,6,2006-04-06T00:00:00+00:00,solver-A,failed,97.child,no replicated effect
+98,98.obs,0,2000-04-08T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 98
+98,98.A,0,2000-04-08T00:00:00+00:00,author-A,asked,98.obs,Does pre-acceptance vibration predict later wear?
+98,98.T,1,2001-04-08T00:00:00+00:00,translator,reformulation,98.A,Compare spectral onset and service records
+98,98.I,1,2001-04-08T00:00:00+00:00,sponsor,opened,98.T,one funded bench test
+98,98.failure,1,2001-04-08T00:00:00+00:00,investigator,failed,98.I,wear record inconclusive
+98,98.surprise,2,2002-04-08T00:00:00+00:00,investigator,observation,98.failure,phase drift also present in a reference clock
+98,98.child,2,2002-04-08T00:00:00+00:00,investigator,asked,98.surprise,Can phase drift predict loss of synchronization?
+98,98.proofA,4,2004-04-07T00:00:00+00:00,solver-A,resolved,98.child,clock drift test reproduced
+98,98.use,5,2005-04-07T00:00:00+00:00,beneficiary,discovery,98.proofA,unrelated relay scheduling fault resolved
+99,99.obs,0,2000-04-09T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 99
+99,99.A,0,2000-04-09T00:00:00+00:00,author-A,asked,99.obs,Does pre-acceptance vibration predict later wear?
+99,99.T,1,2001-04-09T00:00:00+00:00,translator,reformulation,99.A,Compare spectral onset and service records
+99,99.I,1,2001-04-09T00:00:00+00:00,sponsor,opened,99.T,one funded bench test
+99,99.failure,1,2001-04-09T00:00:00+00:00,investigator,failed,99.I,wear record inconclusive
+99,99.B,1,2001-04-09T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+99,99.surprise,2,2002-04-09T00:00:00+00:00,investigator,observation,99.failure,phase drift also present in a reference clock
+99,99.child,2,2002-04-09T00:00:00+00:00,investigator,asked,99.surprise,Can phase drift predict loss of synchronization?
+99,99.IB,2,2002-04-09T00:00:00+00:00,other team,opened,99.B,independent synchronization test
+99,99.proofA,3,2003-04-09T00:00:00+00:00,solver-A,resolved,99.child,clock drift test reproduced
+99,99.use,4,2004-04-08T00:00:00+00:00,beneficiary,discovery,99.proofA,unrelated relay scheduling fault resolved
+99,99.proofB,6,2006-04-08T00:00:00+00:00,solver-B,resolved,99.IB,independent test result
+100,100.obs,0,2000-04-10T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 100
+100,100.A,0,2000-04-10T00:00:00+00:00,author-A,asked,100.obs,Does pre-acceptance vibration predict later wear?
+100,100.T,1,2001-04-10T00:00:00+00:00,translator,reformulation,100.A,Compare spectral onset and service records
+100,100.I,1,2001-04-10T00:00:00+00:00,sponsor,opened,100.T,one funded bench test
+100,100.failure,1,2001-04-10T00:00:00+00:00,investigator,failed,100.I,wear record inconclusive
+100,100.B,1,2001-04-10T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+100,100.surprise,2,2002-04-10T00:00:00+00:00,investigator,observation,100.failure,phase drift also present in a reference clock
+100,100.child,2,2002-04-10T00:00:00+00:00,investigator,asked,100.surprise,Can phase drift predict loss of synchronization?
+100,100.IB,2,2002-04-10T00:00:00+00:00,other team,opened,100.B,independent synchronization test
+100,100.proofB,5,2005-04-09T00:00:00+00:00,solver-B,resolved,100.IB,independent test result
+100,100.proofA,6,2006-04-09T00:00:00+00:00,solver-A,resolved,100.child,clock drift test reproduced
+100,100.use,6,2006-04-09T00:00:00+00:00,beneficiary,discovery,100.proofB,unrelated relay scheduling fault resolved
+101,101.obs,0,2000-04-11T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 101
+101,101.A,0,2000-04-11T00:00:00+00:00,author-A,asked,101.obs,Does pre-acceptance vibration predict later wear?
+101,101.T,1,2001-04-11T00:00:00+00:00,translator,reformulation,101.A,Compare spectral onset and service records
+101,101.I,1,2001-04-11T00:00:00+00:00,sponsor,opened,101.T,one funded bench test
+101,101.failure,1,2001-04-11T00:00:00+00:00,investigator,failed,101.I,wear record inconclusive
+101,101.B,1,2001-04-11T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+101,101.surprise,2,2002-04-11T00:00:00+00:00,investigator,observation,101.failure,phase drift also present in a reference clock
+101,101.child,2,2002-04-11T00:00:00+00:00,investigator,asked,101.surprise,Can phase drift predict loss of synchronization?
+101,101.IB,2,2002-04-11T00:00:00+00:00,other team,opened,101.B,independent synchronization test
+101,101.proofB,4,2004-04-10T00:00:00+00:00,solver-B,resolved,101.IB,independent test result
+101,101.use,5,2005-04-10T00:00:00+00:00,beneficiary,discovery,101.proofB,unrelated relay scheduling fault resolved
+101,101.missA,6,2006-04-10T00:00:00+00:00,solver-A,failed,101.child,no replicated effect
+102,102.obs,0,2000-04-12T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 102
+102,102.A,0,2000-04-12T00:00:00+00:00,author-A,asked,102.obs,Does pre-acceptance vibration predict later wear?
+102,102.T,1,2001-04-12T00:00:00+00:00,translator,reformulation,102.A,Compare spectral onset and service records
+102,102.I,1,2001-04-12T00:00:00+00:00,sponsor,opened,102.T,one funded bench test
+102,102.failure,1,2001-04-12T00:00:00+00:00,investigator,failed,102.I,wear record inconclusive
+102,102.surprise,2,2002-04-12T00:00:00+00:00,investigator,observation,102.failure,phase drift also present in a reference clock
+102,102.child,2,2002-04-12T00:00:00+00:00,investigator,asked,102.surprise,Can phase drift predict loss of synchronization?
+102,102.proofA,4,2004-04-11T00:00:00+00:00,solver-A,resolved,102.child,clock drift test reproduced
+102,102.use,5,2005-04-11T00:00:00+00:00,beneficiary,discovery,102.proofA,unrelated relay scheduling fault resolved
+103,103.obs,0,2000-04-13T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 103
+103,103.A,0,2000-04-13T00:00:00+00:00,author-A,asked,103.obs,Does pre-acceptance vibration predict later wear?
+103,103.T,1,2001-04-13T00:00:00+00:00,translator,reformulation,103.A,Compare spectral onset and service records
+103,103.I,1,2001-04-13T00:00:00+00:00,sponsor,opened,103.T,one funded bench test
+103,103.failure,1,2001-04-13T00:00:00+00:00,investigator,failed,103.I,wear record inconclusive
+103,103.B,1,2001-04-13T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+103,103.surprise,2,2002-04-13T00:00:00+00:00,investigator,observation,103.failure,phase drift also present in a reference clock
+103,103.child,2,2002-04-13T00:00:00+00:00,investigator,asked,103.surprise,Can phase drift predict loss of synchronization?
+103,103.IB,2,2002-04-13T00:00:00+00:00,other team,opened,103.B,independent synchronization test
+103,103.proofA,3,2003-04-13T00:00:00+00:00,solver-A,resolved,103.child,clock drift test reproduced
+103,103.missB,4,2004-04-12T00:00:00+00:00,solver-B,failed,103.IB,independent test result
+103,103.use,4,2004-04-12T00:00:00+00:00,beneficiary,discovery,103.proofA,unrelated relay scheduling fault resolved
+104,104.obs,0,2000-04-14T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 104
+104,104.A,0,2000-04-14T00:00:00+00:00,author-A,asked,104.obs,Does pre-acceptance vibration predict later wear?
+104,104.T,1,2001-04-14T00:00:00+00:00,translator,reformulation,104.A,Compare spectral onset and service records
+104,104.I,1,2001-04-14T00:00:00+00:00,sponsor,opened,104.T,one funded bench test
+104,104.failure,1,2001-04-14T00:00:00+00:00,investigator,failed,104.I,wear record inconclusive
+104,104.surprise,2,2002-04-14T00:00:00+00:00,investigator,observation,104.failure,phase drift also present in a reference clock
+104,104.child,2,2002-04-14T00:00:00+00:00,investigator,asked,104.surprise,Can phase drift predict loss of synchronization?
+104,104.proofA,6,2006-04-13T00:00:00+00:00,solver-A,resolved,104.child,clock drift test reproduced
+104,104.use,7,2007-04-13T00:00:00+00:00,beneficiary,discovery,104.proofA,unrelated relay scheduling fault resolved
+105,105.obs,0,2000-04-15T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 105
+105,105.A,0,2000-04-15T00:00:00+00:00,author-A,asked,105.obs,Does pre-acceptance vibration predict later wear?
+105,105.T,1,2001-04-15T00:00:00+00:00,translator,reformulation,105.A,Compare spectral onset and service records
+105,105.I,1,2001-04-15T00:00:00+00:00,sponsor,opened,105.T,one funded bench test
+105,105.failure,1,2001-04-15T00:00:00+00:00,investigator,failed,105.I,wear record inconclusive
+105,105.B,1,2001-04-15T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+105,105.surprise,2,2002-04-15T00:00:00+00:00,investigator,observation,105.failure,phase drift also present in a reference clock
+105,105.child,2,2002-04-15T00:00:00+00:00,investigator,asked,105.surprise,Can phase drift predict loss of synchronization?
+105,105.IB,2,2002-04-15T00:00:00+00:00,other team,opened,105.B,independent synchronization test
+105,105.missB,5,2005-04-14T00:00:00+00:00,solver-B,failed,105.IB,independent test result
+105,105.proofA,6,2006-04-14T00:00:00+00:00,solver-A,resolved,105.child,clock drift test reproduced
+105,105.use,7,2007-04-14T00:00:00+00:00,beneficiary,discovery,105.proofA,unrelated relay scheduling fault resolved
+106,106.obs,0,2000-04-16T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 106
+106,106.A,0,2000-04-16T00:00:00+00:00,author-A,asked,106.obs,Does pre-acceptance vibration predict later wear?
+106,106.T,1,2001-04-16T00:00:00+00:00,translator,reformulation,106.A,Compare spectral onset and service records
+106,106.I,1,2001-04-16T00:00:00+00:00,sponsor,opened,106.T,one funded bench test
+106,106.failure,1,2001-04-16T00:00:00+00:00,investigator,failed,106.I,wear record inconclusive
+106,106.B,1,2001-04-16T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+106,106.surprise,2,2002-04-16T00:00:00+00:00,investigator,observation,106.failure,phase drift also present in a reference clock
+106,106.child,2,2002-04-16T00:00:00+00:00,investigator,asked,106.surprise,Can phase drift predict loss of synchronization?
+106,106.IB,2,2002-04-16T00:00:00+00:00,other team,opened,106.B,independent synchronization test
+106,106.proofB,3,2003-04-16T00:00:00+00:00,solver-B,resolved,106.IB,independent test result
+106,106.use,4,2004-04-15T00:00:00+00:00,beneficiary,discovery,106.proofB,unrelated relay scheduling fault resolved
+106,106.proofA,5,2005-04-15T00:00:00+00:00,solver-A,resolved,106.child,clock drift test reproduced
+107,107.obs,0,2000-04-17T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 107
+107,107.A,0,2000-04-17T00:00:00+00:00,author-A,asked,107.obs,Does pre-acceptance vibration predict later wear?
+107,107.T,1,2001-04-17T00:00:00+00:00,translator,reformulation,107.A,Compare spectral onset and service records
+107,107.I,1,2001-04-17T00:00:00+00:00,sponsor,opened,107.T,one funded bench test
+107,107.failure,1,2001-04-17T00:00:00+00:00,investigator,failed,107.I,wear record inconclusive
+107,107.B,1,2001-04-17T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+107,107.surprise,2,2002-04-17T00:00:00+00:00,investigator,observation,107.failure,phase drift also present in a reference clock
+107,107.child,2,2002-04-17T00:00:00+00:00,investigator,asked,107.surprise,Can phase drift predict loss of synchronization?
+107,107.IB,2,2002-04-17T00:00:00+00:00,other team,opened,107.B,independent synchronization test
+107,107.proofB,4,2004-04-16T00:00:00+00:00,solver-B,resolved,107.IB,independent test result
+107,107.proofA,5,2005-04-16T00:00:00+00:00,solver-A,resolved,107.child,clock drift test reproduced
+107,107.use,5,2005-04-16T00:00:00+00:00,beneficiary,discovery,107.proofB,unrelated relay scheduling fault resolved
+108,108.obs,0,2000-04-18T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 108
+108,108.A,0,2000-04-18T00:00:00+00:00,author-A,asked,108.obs,Does pre-acceptance vibration predict later wear?
+108,108.T,1,2001-04-18T00:00:00+00:00,translator,reformulation,108.A,Compare spectral onset and service records
+108,108.I,1,2001-04-18T00:00:00+00:00,sponsor,opened,108.T,one funded bench test
+108,108.failure,1,2001-04-18T00:00:00+00:00,investigator,failed,108.I,wear record inconclusive
+108,108.surprise,2,2002-04-18T00:00:00+00:00,investigator,observation,108.failure,phase drift also present in a reference clock
+108,108.child,2,2002-04-18T00:00:00+00:00,investigator,asked,108.surprise,Can phase drift predict loss of synchronization?
+108,108.proofA,3,2003-04-18T00:00:00+00:00,solver-A,resolved,108.child,clock drift test reproduced
+108,108.use,4,2004-04-17T00:00:00+00:00,beneficiary,discovery,108.proofA,unrelated relay scheduling fault resolved
+109,109.obs,0,2000-04-19T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 109
+109,109.A,0,2000-04-19T00:00:00+00:00,author-A,asked,109.obs,Does pre-acceptance vibration predict later wear?
+109,109.T,1,2001-04-19T00:00:00+00:00,translator,reformulation,109.A,Compare spectral onset and service records
+109,109.I,1,2001-04-19T00:00:00+00:00,sponsor,opened,109.T,one funded bench test
+109,109.failure,1,2001-04-19T00:00:00+00:00,investigator,failed,109.I,wear record inconclusive
+109,109.B,1,2001-04-19T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+109,109.surprise,2,2002-04-19T00:00:00+00:00,investigator,observation,109.failure,phase drift also present in a reference clock
+109,109.child,2,2002-04-19T00:00:00+00:00,investigator,asked,109.surprise,Can phase drift predict loss of synchronization?
+109,109.IB,2,2002-04-19T00:00:00+00:00,other team,opened,109.B,independent synchronization test
+109,109.proofA,4,2004-04-18T00:00:00+00:00,solver-A,resolved,109.child,clock drift test reproduced
+109,109.use,5,2005-04-18T00:00:00+00:00,beneficiary,discovery,109.proofA,unrelated relay scheduling fault resolved
+109,109.proofB,6,2006-04-18T00:00:00+00:00,solver-B,resolved,109.IB,independent test result
+110,110.obs,0,2000-04-20T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 110
+110,110.A,0,2000-04-20T00:00:00+00:00,author-A,asked,110.obs,Does pre-acceptance vibration predict later wear?
+110,110.T,1,2001-04-20T00:00:00+00:00,translator,reformulation,110.A,Compare spectral onset and service records
+110,110.I,1,2001-04-20T00:00:00+00:00,sponsor,opened,110.T,one funded bench test
+110,110.failure,1,2001-04-20T00:00:00+00:00,investigator,failed,110.I,wear record inconclusive
+110,110.B,1,2001-04-20T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+110,110.surprise,2,2002-04-20T00:00:00+00:00,investigator,observation,110.failure,phase drift also present in a reference clock
+110,110.child,2,2002-04-20T00:00:00+00:00,investigator,asked,110.surprise,Can phase drift predict loss of synchronization?
+110,110.IB,2,2002-04-20T00:00:00+00:00,other team,opened,110.B,independent synchronization test
+110,110.proofB,3,2003-04-20T00:00:00+00:00,solver-B,resolved,110.IB,independent test result
+110,110.use,4,2004-04-19T00:00:00+00:00,beneficiary,discovery,110.proofB,unrelated relay scheduling fault resolved
+110,110.proofA,6,2006-04-19T00:00:00+00:00,solver-A,resolved,110.child,clock drift test reproduced
+111,111.obs,0,2000-04-21T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 111
+111,111.A,0,2000-04-21T00:00:00+00:00,author-A,asked,111.obs,Does pre-acceptance vibration predict later wear?
+111,111.T,1,2001-04-21T00:00:00+00:00,translator,reformulation,111.A,Compare spectral onset and service records
+111,111.I,1,2001-04-21T00:00:00+00:00,sponsor,opened,111.T,one funded bench test
+111,111.failure,1,2001-04-21T00:00:00+00:00,investigator,failed,111.I,wear record inconclusive
+111,111.surprise,2,2002-04-21T00:00:00+00:00,investigator,observation,111.failure,phase drift also present in a reference clock
+111,111.child,2,2002-04-21T00:00:00+00:00,investigator,asked,111.surprise,Can phase drift predict loss of synchronization?
+111,111.proofA,4,2004-04-20T00:00:00+00:00,solver-A,resolved,111.child,clock drift test reproduced
+111,111.use,5,2005-04-20T00:00:00+00:00,beneficiary,discovery,111.proofA,unrelated relay scheduling fault resolved
+112,112.obs,0,2000-04-22T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 112
+112,112.A,0,2000-04-22T00:00:00+00:00,author-A,asked,112.obs,Does pre-acceptance vibration predict later wear?
+112,112.T,1,2001-04-22T00:00:00+00:00,translator,reformulation,112.A,Compare spectral onset and service records
+112,112.I,1,2001-04-22T00:00:00+00:00,sponsor,opened,112.T,one funded bench test
+112,112.failure,1,2001-04-22T00:00:00+00:00,investigator,failed,112.I,wear record inconclusive
+112,112.B,1,2001-04-22T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+112,112.surprise,2,2002-04-22T00:00:00+00:00,investigator,observation,112.failure,phase drift also present in a reference clock
+112,112.child,2,2002-04-22T00:00:00+00:00,investigator,asked,112.surprise,Can phase drift predict loss of synchronization?
+112,112.IB,2,2002-04-22T00:00:00+00:00,other team,opened,112.B,independent synchronization test
+112,112.proofA,4,2004-04-21T00:00:00+00:00,solver-A,resolved,112.child,clock drift test reproduced
+112,112.proofB,5,2005-04-21T00:00:00+00:00,solver-B,resolved,112.IB,independent test result
+112,112.use,5,2005-04-21T00:00:00+00:00,beneficiary,discovery,112.proofA,unrelated relay scheduling fault resolved
+113,113.obs,0,2000-04-23T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 113
+113,113.A,0,2000-04-23T00:00:00+00:00,author-A,asked,113.obs,Does pre-acceptance vibration predict later wear?
+113,113.T,1,2001-04-23T00:00:00+00:00,translator,reformulation,113.A,Compare spectral onset and service records
+113,113.I,1,2001-04-23T00:00:00+00:00,sponsor,opened,113.T,one funded bench test
+113,113.failure,1,2001-04-23T00:00:00+00:00,investigator,failed,113.I,wear record inconclusive
+113,113.B,1,2001-04-23T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+113,113.surprise,2,2002-04-23T00:00:00+00:00,investigator,observation,113.failure,phase drift also present in a reference clock
+113,113.child,2,2002-04-23T00:00:00+00:00,investigator,asked,113.surprise,Can phase drift predict loss of synchronization?
+113,113.IB,2,2002-04-23T00:00:00+00:00,other team,opened,113.B,independent synchronization test
+113,113.proofA,3,2003-04-23T00:00:00+00:00,solver-A,resolved,113.child,clock drift test reproduced
+113,113.missB,4,2004-04-22T00:00:00+00:00,solver-B,failed,113.IB,independent test result
+113,113.use,4,2004-04-22T00:00:00+00:00,beneficiary,discovery,113.proofA,unrelated relay scheduling fault resolved
+114,114.obs,0,2000-04-24T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 114
+114,114.A,0,2000-04-24T00:00:00+00:00,author-A,asked,114.obs,Does pre-acceptance vibration predict later wear?
+114,114.T,1,2001-04-24T00:00:00+00:00,translator,reformulation,114.A,Compare spectral onset and service records
+114,114.I,1,2001-04-24T00:00:00+00:00,sponsor,opened,114.T,one funded bench test
+114,114.failure,1,2001-04-24T00:00:00+00:00,investigator,failed,114.I,wear record inconclusive
+114,114.B,1,2001-04-24T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+114,114.surprise,2,2002-04-24T00:00:00+00:00,investigator,observation,114.failure,phase drift also present in a reference clock
+114,114.child,2,2002-04-24T00:00:00+00:00,investigator,asked,114.surprise,Can phase drift predict loss of synchronization?
+114,114.IB,2,2002-04-24T00:00:00+00:00,other team,opened,114.B,independent synchronization test
+114,114.proofA,3,2003-04-24T00:00:00+00:00,solver-A,resolved,114.child,clock drift test reproduced
+114,114.missB,4,2004-04-23T00:00:00+00:00,solver-B,failed,114.IB,independent test result
+114,114.use,4,2004-04-23T00:00:00+00:00,beneficiary,discovery,114.proofA,unrelated relay scheduling fault resolved
+115,115.obs,0,2000-04-25T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 115
+115,115.A,0,2000-04-25T00:00:00+00:00,author-A,asked,115.obs,Does pre-acceptance vibration predict later wear?
+115,115.T,1,2001-04-25T00:00:00+00:00,translator,reformulation,115.A,Compare spectral onset and service records
+115,115.I,1,2001-04-25T00:00:00+00:00,sponsor,opened,115.T,one funded bench test
+115,115.failure,1,2001-04-25T00:00:00+00:00,investigator,failed,115.I,wear record inconclusive
+115,115.B,1,2001-04-25T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+115,115.surprise,2,2002-04-25T00:00:00+00:00,investigator,observation,115.failure,phase drift also present in a reference clock
+115,115.child,2,2002-04-25T00:00:00+00:00,investigator,asked,115.surprise,Can phase drift predict loss of synchronization?
+115,115.IB,2,2002-04-25T00:00:00+00:00,other team,opened,115.B,independent synchronization test
+115,115.proofB,3,2003-04-25T00:00:00+00:00,solver-B,resolved,115.IB,independent test result
+115,115.use,4,2004-04-24T00:00:00+00:00,beneficiary,discovery,115.proofB,unrelated relay scheduling fault resolved
+115,115.proofA,5,2005-04-24T00:00:00+00:00,solver-A,resolved,115.child,clock drift test reproduced
+116,116.obs,0,2000-04-26T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 116
+116,116.A,0,2000-04-26T00:00:00+00:00,author-A,asked,116.obs,Does pre-acceptance vibration predict later wear?
+116,116.T,1,2001-04-26T00:00:00+00:00,translator,reformulation,116.A,Compare spectral onset and service records
+116,116.I,1,2001-04-26T00:00:00+00:00,sponsor,opened,116.T,one funded bench test
+116,116.failure,1,2001-04-26T00:00:00+00:00,investigator,failed,116.I,wear record inconclusive
+116,116.B,1,2001-04-26T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+116,116.surprise,2,2002-04-26T00:00:00+00:00,investigator,observation,116.failure,phase drift also present in a reference clock
+116,116.child,2,2002-04-26T00:00:00+00:00,investigator,asked,116.surprise,Can phase drift predict loss of synchronization?
+116,116.IB,2,2002-04-26T00:00:00+00:00,other team,opened,116.B,independent synchronization test
+116,116.proofB,4,2004-04-25T00:00:00+00:00,solver-B,resolved,116.IB,independent test result
+116,116.proofA,5,2005-04-25T00:00:00+00:00,solver-A,resolved,116.child,clock drift test reproduced
+116,116.use,5,2005-04-25T00:00:00+00:00,beneficiary,discovery,116.proofB,unrelated relay scheduling fault resolved
+117,117.obs,0,2000-04-27T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 117
+117,117.A,0,2000-04-27T00:00:00+00:00,author-A,asked,117.obs,Does pre-acceptance vibration predict later wear?
+117,117.T,1,2001-04-27T00:00:00+00:00,translator,reformulation,117.A,Compare spectral onset and service records
+117,117.I,1,2001-04-27T00:00:00+00:00,sponsor,opened,117.T,one funded bench test
+117,117.failure,1,2001-04-27T00:00:00+00:00,investigator,failed,117.I,wear record inconclusive
+117,117.B,1,2001-04-27T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+117,117.surprise,2,2002-04-27T00:00:00+00:00,investigator,observation,117.failure,phase drift also present in a reference clock
+117,117.child,2,2002-04-27T00:00:00+00:00,investigator,asked,117.surprise,Can phase drift predict loss of synchronization?
+117,117.IB,2,2002-04-27T00:00:00+00:00,other team,opened,117.B,independent synchronization test
+117,117.proofB,4,2004-04-26T00:00:00+00:00,solver-B,resolved,117.IB,independent test result
+117,117.use,5,2005-04-26T00:00:00+00:00,beneficiary,discovery,117.proofB,unrelated relay scheduling fault resolved
+117,117.missA,6,2006-04-26T00:00:00+00:00,solver-A,failed,117.child,no replicated effect
+118,118.obs,0,2000-04-28T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 118
+118,118.A,0,2000-04-28T00:00:00+00:00,author-A,asked,118.obs,Does pre-acceptance vibration predict later wear?
+118,118.T,1,2001-04-28T00:00:00+00:00,translator,reformulation,118.A,Compare spectral onset and service records
+118,118.I,1,2001-04-28T00:00:00+00:00,sponsor,opened,118.T,one funded bench test
+118,118.failure,1,2001-04-28T00:00:00+00:00,investigator,failed,118.I,wear record inconclusive
+118,118.surprise,2,2002-04-28T00:00:00+00:00,investigator,observation,118.failure,phase drift also present in a reference clock
+118,118.child,2,2002-04-28T00:00:00+00:00,investigator,asked,118.surprise,Can phase drift predict loss of synchronization?
+118,118.proofA,5,2005-04-27T00:00:00+00:00,solver-A,resolved,118.child,clock drift test reproduced
+118,118.use,6,2006-04-27T00:00:00+00:00,beneficiary,discovery,118.proofA,unrelated relay scheduling fault resolved
+119,119.obs,0,2000-04-29T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 119
+119,119.A,0,2000-04-29T00:00:00+00:00,author-A,asked,119.obs,Does pre-acceptance vibration predict later wear?
+119,119.T,1,2001-04-29T00:00:00+00:00,translator,reformulation,119.A,Compare spectral onset and service records
+119,119.I,1,2001-04-29T00:00:00+00:00,sponsor,opened,119.T,one funded bench test
+119,119.failure,1,2001-04-29T00:00:00+00:00,investigator,failed,119.I,wear record inconclusive
+119,119.B,1,2001-04-29T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+119,119.surprise,2,2002-04-29T00:00:00+00:00,investigator,observation,119.failure,phase drift also present in a reference clock
+119,119.child,2,2002-04-29T00:00:00+00:00,investigator,asked,119.surprise,Can phase drift predict loss of synchronization?
+119,119.IB,2,2002-04-29T00:00:00+00:00,other team,opened,119.B,independent synchronization test
+119,119.proofB,5,2005-04-28T00:00:00+00:00,solver-B,resolved,119.IB,independent test result
+119,119.missA,6,2006-04-28T00:00:00+00:00,solver-A,failed,119.child,no replicated effect
+119,119.use,6,2006-04-28T00:00:00+00:00,beneficiary,discovery,119.proofB,unrelated relay scheduling fault resolved
+120,120.obs,0,2000-04-30T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 120
+120,120.A,0,2000-04-30T00:00:00+00:00,author-A,asked,120.obs,Does pre-acceptance vibration predict later wear?
+120,120.T,1,2001-04-30T00:00:00+00:00,translator,reformulation,120.A,Compare spectral onset and service records
+120,120.I,1,2001-04-30T00:00:00+00:00,sponsor,opened,120.T,one funded bench test
+120,120.failure,1,2001-04-30T00:00:00+00:00,investigator,failed,120.I,wear record inconclusive
+120,120.B,1,2001-04-30T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+120,120.surprise,2,2002-04-30T00:00:00+00:00,investigator,observation,120.failure,phase drift also present in a reference clock
+120,120.child,2,2002-04-30T00:00:00+00:00,investigator,asked,120.surprise,Can phase drift predict loss of synchronization?
+120,120.IB,2,2002-04-30T00:00:00+00:00,other team,opened,120.B,independent synchronization test
+120,120.proofB,3,2003-04-30T00:00:00+00:00,solver-B,resolved,120.IB,independent test result
+120,120.use,4,2004-04-29T00:00:00+00:00,beneficiary,discovery,120.proofB,unrelated relay scheduling fault resolved
+120,120.proofA,6,2006-04-29T00:00:00+00:00,solver-A,resolved,120.child,clock drift test reproduced
+121,121.obs,0,2000-05-01T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 121
+121,121.A,0,2000-05-01T00:00:00+00:00,author-A,asked,121.obs,Does pre-acceptance vibration predict later wear?
+121,121.T,1,2001-05-01T00:00:00+00:00,translator,reformulation,121.A,Compare spectral onset and service records
+121,121.I,1,2001-05-01T00:00:00+00:00,sponsor,opened,121.T,one funded bench test
+121,121.failure,1,2001-05-01T00:00:00+00:00,investigator,failed,121.I,wear record inconclusive
+121,121.surprise,2,2002-05-01T00:00:00+00:00,investigator,observation,121.failure,phase drift also present in a reference clock
+121,121.child,2,2002-05-01T00:00:00+00:00,investigator,asked,121.surprise,Can phase drift predict loss of synchronization?
+121,121.proofA,6,2006-04-30T00:00:00+00:00,solver-A,resolved,121.child,clock drift test reproduced
+121,121.use,7,2007-04-30T00:00:00+00:00,beneficiary,discovery,121.proofA,unrelated relay scheduling fault resolved
+122,122.obs,0,2000-05-02T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 122
+122,122.A,0,2000-05-02T00:00:00+00:00,author-A,asked,122.obs,Does pre-acceptance vibration predict later wear?
+122,122.T,1,2001-05-02T00:00:00+00:00,translator,reformulation,122.A,Compare spectral onset and service records
+122,122.I,1,2001-05-02T00:00:00+00:00,sponsor,opened,122.T,one funded bench test
+122,122.failure,1,2001-05-02T00:00:00+00:00,investigator,failed,122.I,wear record inconclusive
+122,122.B,1,2001-05-02T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+122,122.surprise,2,2002-05-02T00:00:00+00:00,investigator,observation,122.failure,phase drift also present in a reference clock
+122,122.child,2,2002-05-02T00:00:00+00:00,investigator,asked,122.surprise,Can phase drift predict loss of synchronization?
+122,122.IB,2,2002-05-02T00:00:00+00:00,other team,opened,122.B,independent synchronization test
+122,122.proofA,5,2005-05-01T00:00:00+00:00,solver-A,resolved,122.child,clock drift test reproduced
+122,122.proofB,6,2006-05-01T00:00:00+00:00,solver-B,resolved,122.IB,independent test result
+122,122.use,6,2006-05-01T00:00:00+00:00,beneficiary,discovery,122.proofA,unrelated relay scheduling fault resolved
+123,123.obs,0,2000-05-03T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 123
+123,123.A,0,2000-05-03T00:00:00+00:00,author-A,asked,123.obs,Does pre-acceptance vibration predict later wear?
+123,123.T,1,2001-05-03T00:00:00+00:00,translator,reformulation,123.A,Compare spectral onset and service records
+123,123.I,1,2001-05-03T00:00:00+00:00,sponsor,opened,123.T,one funded bench test
+123,123.failure,1,2001-05-03T00:00:00+00:00,investigator,failed,123.I,wear record inconclusive
+123,123.surprise,2,2002-05-03T00:00:00+00:00,investigator,observation,123.failure,phase drift also present in a reference clock
+123,123.child,2,2002-05-03T00:00:00+00:00,investigator,asked,123.surprise,Can phase drift predict loss of synchronization?
+123,123.missA,6,2006-05-02T00:00:00+00:00,solver-A,failed,123.child,no replicated effect
+124,124.obs,0,2000-05-04T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 124
+124,124.A,0,2000-05-04T00:00:00+00:00,author-A,asked,124.obs,Does pre-acceptance vibration predict later wear?
+124,124.T,1,2001-05-04T00:00:00+00:00,translator,reformulation,124.A,Compare spectral onset and service records
+124,124.I,1,2001-05-04T00:00:00+00:00,sponsor,opened,124.T,one funded bench test
+124,124.failure,1,2001-05-04T00:00:00+00:00,investigator,failed,124.I,wear record inconclusive
+124,124.B,1,2001-05-04T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+124,124.surprise,2,2002-05-04T00:00:00+00:00,investigator,observation,124.failure,phase drift also present in a reference clock
+124,124.child,2,2002-05-04T00:00:00+00:00,investigator,asked,124.surprise,Can phase drift predict loss of synchronization?
+124,124.IB,2,2002-05-04T00:00:00+00:00,other team,opened,124.B,independent synchronization test
+124,124.proofA,3,2003-05-04T00:00:00+00:00,solver-A,resolved,124.child,clock drift test reproduced
+124,124.proofB,4,2004-05-03T00:00:00+00:00,solver-B,resolved,124.IB,independent test result
+124,124.use,4,2004-05-03T00:00:00+00:00,beneficiary,discovery,124.proofA,unrelated relay scheduling fault resolved
+125,125.obs,0,2000-05-05T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 125
+125,125.A,0,2000-05-05T00:00:00+00:00,author-A,asked,125.obs,Does pre-acceptance vibration predict later wear?
+125,125.T,1,2001-05-05T00:00:00+00:00,translator,reformulation,125.A,Compare spectral onset and service records
+125,125.I,1,2001-05-05T00:00:00+00:00,sponsor,opened,125.T,one funded bench test
+125,125.failure,1,2001-05-05T00:00:00+00:00,investigator,failed,125.I,wear record inconclusive
+125,125.B,1,2001-05-05T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+125,125.surprise,2,2002-05-05T00:00:00+00:00,investigator,observation,125.failure,phase drift also present in a reference clock
+125,125.child,2,2002-05-05T00:00:00+00:00,investigator,asked,125.surprise,Can phase drift predict loss of synchronization?
+125,125.IB,2,2002-05-05T00:00:00+00:00,other team,opened,125.B,independent synchronization test
+125,125.proofA,5,2005-05-04T00:00:00+00:00,solver-A,resolved,125.child,clock drift test reproduced
+125,125.proofB,6,2006-05-04T00:00:00+00:00,solver-B,resolved,125.IB,independent test result
+125,125.use,6,2006-05-04T00:00:00+00:00,beneficiary,discovery,125.proofA,unrelated relay scheduling fault resolved
+126,126.obs,0,2000-05-06T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 126
+126,126.A,0,2000-05-06T00:00:00+00:00,author-A,asked,126.obs,Does pre-acceptance vibration predict later wear?
+126,126.T,1,2001-05-06T00:00:00+00:00,translator,reformulation,126.A,Compare spectral onset and service records
+126,126.I,1,2001-05-06T00:00:00+00:00,sponsor,opened,126.T,one funded bench test
+126,126.failure,1,2001-05-06T00:00:00+00:00,investigator,failed,126.I,wear record inconclusive
+126,126.B,1,2001-05-06T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+126,126.surprise,2,2002-05-06T00:00:00+00:00,investigator,observation,126.failure,phase drift also present in a reference clock
+126,126.child,2,2002-05-06T00:00:00+00:00,investigator,asked,126.surprise,Can phase drift predict loss of synchronization?
+126,126.IB,2,2002-05-06T00:00:00+00:00,other team,opened,126.B,independent synchronization test
+126,126.proofB,3,2003-05-06T00:00:00+00:00,solver-B,resolved,126.IB,independent test result
+126,126.use,4,2004-05-05T00:00:00+00:00,beneficiary,discovery,126.proofB,unrelated relay scheduling fault resolved
+126,126.proofA,6,2006-05-05T00:00:00+00:00,solver-A,resolved,126.child,clock drift test reproduced
+127,127.obs,0,2000-05-07T00:00:00+00:00,observer,observation,,vibration before acceptance in trial 127
+127,127.A,0,2000-05-07T00:00:00+00:00,author-A,asked,127.obs,Does pre-acceptance vibration predict later wear?
+127,127.T,1,2001-05-07T00:00:00+00:00,translator,reformulation,127.A,Compare spectral onset and service records
+127,127.I,1,2001-05-07T00:00:00+00:00,sponsor,opened,127.T,one funded bench test
+127,127.failure,1,2001-05-07T00:00:00+00:00,investigator,failed,127.I,wear record inconclusive
+127,127.B,1,2001-05-07T00:00:00+00:00,author-B,independent rediscovery,,"separate clock log, no access to A"
+127,127.surprise,2,2002-05-07T00:00:00+00:00,investigator,observation,127.failure,phase drift also present in a reference clock
+127,127.child,2,2002-05-07T00:00:00+00:00,investigator,asked,127.surprise,Can phase drift predict loss of synchronization?
+127,127.IB,2,2002-05-07T00:00:00+00:00,other team,opened,127.B,independent synchronization test
+127,127.proofA,4,2004-05-06T00:00:00+00:00,solver-A,resolved,127.child,clock drift test reproduced
+127,127.proofB,5,2005-05-06T00:00:00+00:00,solver-B,resolved,127.IB,independent test result
+127,127.use,5,2005-05-06T00:00:00+00:00,beneficiary,discovery,127.proofA,unrelated relay scheduling fault resolved

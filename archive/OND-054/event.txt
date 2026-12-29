@@ -1,0 +1,7 @@
+rejected missing task
+rejected slot reused
+rejected ineligible edge
+rejected upper bound not attained
+rejected bad subset
+100 fresh instances passed
+144

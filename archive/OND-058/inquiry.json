@@ -1,0 +1,17 @@
+{
+ "status":"fictional private fixture, no real rights granted",
+ "extends":"OND-057/question.json",
+ "identity":{"id":"box-01","revision":1,"text":"What produces the vibration before the green light?","owner":null},
+ "origin":{"observer":"child","formulator":"child","observed_at":"story day 0","source":"Paper VI, The hour after the examination"},
+ "motivation":{"decision":"whether the test instrument needs inspection","current_relevance":"unknown"},
+ "evidence":[{"id":"e1","claim":"sound reported immediately before acceptance","status":"fictional report"}],
+ "attempts":[{"id":"a1","method":"component replacement","outcome":"unresolved","excluded_explanations":null,"note":"individual exclusions unavailable"}],
+ "dependencies":{"complete":false,"items":[{"id":"d1","kind":"capability","description":"compare timing against independent measurement","status":"proposed"}]},
+ "reactivation":{"watch":["capability","evidence","representation"],"review_every":4,"last_review":0,"clock":"story period","review_cost":null},
+ "funding":{"pledges":[],"committed":null,"release_conditions":null},
+ "stewardship":{"accepted_by":null,"authority":null,"successor":null,"review_queue":"unassigned private intake"},
+ "resolution":{"criteria":null,"scope":null,"reviewer":null,"state":"unresolved","evidence":[]},
+ "lineage":{"parents":[],"descendants":[],"translations":[],"independent_rediscoveries":[]},
+ "clocks":{"observation":0,"formulation":0,"recognition":0,"feasibility":null,"rediscovery":null,"activation":1,"resolution":null,"application":null},
+ "permissions":{"publish":false,"contact":false,"disclose_evidence":false,"transfer":false}
+}

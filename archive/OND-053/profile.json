@@ -1,0 +1,8 @@
+{
+  "status":"unfilled private template",
+  "ticket":{"beneficiary":null,"authorization":null,"snapshot":null,"deadline":null,"requirements":[],"fallback":null,"funding":null},
+  "gitwood":{"attempted":[],"accomplished":[],"discovered":[],"assistance":[],"successful_challenges":[],"learned":[],"unverified":[],"enabled_for_others":[]},
+  "combine":{"prediction_before_transfer":null,"confidence":null,"blind_verdict":null,"future_performance":[],"appeal":null},
+  "compiler":{"action_id":null,"preexisting_requirement_ids":[],"receipts":[],"distinct_consequence_ids":[],"cost_ids":[]},
+  "permissions":{"inspection":false,"production":false,"publication":false,"attribution":false,"broadcast":false}
+}

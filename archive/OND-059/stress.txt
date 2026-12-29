@@ -1,0 +1,17 @@
+joint eligibility 32 multi 107
+A9 realization RMSE 2.523495881654964 4.646677279075727
+1 zero uses 226 net 13.259730356835064 strict ledger 0.32269910683506475
+6 zero uses 237 net 25.409805258838674 strict ledger 12.472774008838673
+8 zero uses 193 net 14.6808689543413 strict ledger 1.7438377043413007
+9 zero uses 133 net 27.87256553667459 strict ledger 14.935534286674592
+use fraction 0 -17.6956875
+use fraction 0.12 -13.816466022260984
+use fraction 0.25 -9.819142126563829
+use fraction 0.5 -1.8727508760531448
+use fraction 1.0 14.935534286674592
+{'mode': 'piece', 'leak': 0, 'price': np.float64(0.16), 'paid': np.float64(19.38125), 'extra': np.float64(106.2109375), 'valid': np.float64(7.09375)}
+{'mode': 'piece', 'leak': 0.3, 'price': np.float64(0.16), 'paid': np.float64(19.38125), 'extra': np.float64(106.2109375), 'valid': np.float64(7.09375)}
+{'mode': 'piece', 'leak': 0.6, 'price': np.float64(0.16), 'paid': np.float64(19.38125), 'extra': np.float64(106.2109375), 'valid': np.float64(7.09375)}
+{'mode': 'work', 'leak': 0, 'price': np.float64(0.9), 'paid': np.float64(19.37109375), 'extra': np.float64(0.0), 'valid': np.float64(21.5234375)}
+{'mode': 'work', 'leak': 0.3, 'price': np.float64(0.5), 'paid': np.float64(19.37890625), 'extra': np.float64(85.859375), 'valid': np.float64(13.0)}
+{'mode': 'work', 'leak': 0.6, 'price': np.float64(0.27), 'paid': np.float64(20.18503125), 'extra': np.float64(111.3828125), 'valid': np.float64(7.9296875)}

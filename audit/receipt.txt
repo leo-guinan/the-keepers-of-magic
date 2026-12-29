@@ -1,0 +1,10 @@
+Manifest entries verified 395
+idle -4.99453125
+mandatory 0.93133079
+adaptive 1.64219743
+oracle 5.12790126
+option 0.71086664
+reversal 3618
+original_optimal 2529
+declined 1443
+always_active 0.9348877

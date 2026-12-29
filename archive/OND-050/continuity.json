@@ -1,0 +1,7 @@
+{
+  "status":"fictional example, no appointment or authority granted",
+  "contribution":{"id":"instrument-1","creator":"wizard","source":"Paper V, The day after graduation","permissions":"unknown"},
+  "capability":{"subject":"prospective repairer","task":"repair instrument-1","test":"independent repair and functional replay","observed_at":null,"expires_at":null,"evidence":null},
+  "responsibility":{"source":"wizard's acknowledged promise","trigger":"breakage","beneficiary":"original family, succession scope unresolved","successor":null,"understood":null,"accepted_at":null,"resources":null,"limited_authority":null,"reserve":null,"renewal":null,"completion_receipt":null,"fallback":"originator pending validated handoff"},
+  "editorial_rule":"Future Radio may describe a proposed handoff as proposed. Require separately dated evidence for creation, demonstrated capability, accepted duty and actual repair."
+}

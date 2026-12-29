@@ -1,0 +1,6 @@
+{
+ "status":"fictional exercise, no permission issued",
+ "capability":{"person":"apprentice","accomplishment":"repaired the first instrument","conditions":"home workshop","assistance":"master observed, intervention unknown","verification":"master examined completed repair","last_demonstrated":"one week before arrival","uncertainty":"second instrument and unfamiliar workshop","inspection_grant":[]},
+ "responsibility":{"promise":"second instrument repair requested","remaining":"diagnose, repair and test","satisfied":["request received"],"state":"retain original parts and fault record","evidence":[],"authority_required":["owner consent","local work authorization"],"consequences":["irreversible damage","delay"],"accepted_by":null,"minimum_continuous_minutes":null,"checkpoint":null},
+ "decision":{"capable":"uncertain","demonstrated":"prior task only","recognized":"pending","authorized":false,"liable":null,"next":"obtain inspection consent, compare conditions, identify guarantor and offer a reversible supervised diagnostic"}
+}

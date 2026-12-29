@@ -1,0 +1,2 @@
+nearest distinct 152 mean 0.3523002421307506 near 0 success 385 joint 413
+joint success 389 local training adds 58

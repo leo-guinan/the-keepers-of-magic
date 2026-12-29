@@ -1,0 +1,8 @@
+reformulate 242 192
+dependency 229 178
+observation 223 166
+design 203 154
+ruleOut 217 150
+recruit 210 157
+instrument 230 161
+resolve 4 3
